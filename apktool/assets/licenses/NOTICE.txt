@@ -1,0 +1,7 @@
+ZhenyaClient 1.73
+ZhenyaHost (native ARM32) and ZhenyaRuntime (ARM32 to ARM64)
+Dynarmic: Vita3K/dynarmic 86458a0, 0BSD, with our documented patches
+https://github.com/Vita3K/dynarmic
+Guest unwind/builtins: LLVM from NDK r29, Apache-2.0 with LLVM exceptions
+HiddenApiBypass 6.1: Apache-2.0
+Minecraft belongs to Mojang. Original game input and authentication retained.

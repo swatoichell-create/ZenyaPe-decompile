@@ -1,0 +1,6 @@
+package com.mojang.android;
+
+/* JADX INFO: loaded from: C:\Users\Swc\Documents\ZenyaPe\work\base\classes.dex */
+public interface StringValue {
+    String getStringValue();
+}

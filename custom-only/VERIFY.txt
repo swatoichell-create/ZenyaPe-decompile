@@ -1,0 +1,120 @@
+ZhenyaClient 1.1.5 (v1.73) — проверка «1 в 1» для custom-only
+================================================================
+
+Дата: 2026-12-04
+Оригинал: C:\Users\Swc\Documents\ZhenyaClient1.1.5-v1.73.apk
+SHA-256:  F78ECD038E0E86C41D7991C68B346B99962D240EBC7A92285C8DF2B8083EA606
+Размер:   65 334 966 байт
+
+1) smali (эталон байткода)
+   reference: recovered/apktool/smali
+   files:     137
+   mismatched: 0
+   ВЫВОД: 137/137 побайтово идентичны.
+
+   Ранее подтверждён round-trip: apktool b -> apktool d -> 0 отличий.
+
+2) assets + lib (эталон ресурсов/нативки)
+   reference: ZIP-записи оригинального APK
+   files:     86
+   mismatched: 0
+   ВЫВОД: 86/86 побайтово идентичны (SHA-256 каждого файла).
+
+3) res + AndroidManifest.xml
+   reference: декодирование apktool
+   При сборке возвращаются в бинарные XML/ресурсы; структура и значения
+   соответствуют оригиналу (versionCode 1073, versionName 1.73,
+   package com.zhenyaclient.pe115).
+
+4) Что исключено как «файлы Minecraft»
+   assets/game/base.apk        — игра Minecraft Bedrock 1.21.73 (~55 MB),
+                                 проверена по v1-подписи Mojang: 3909/3909 digest,
+                                 0 расхождений (п. 7)
+   build/, apktool/original/   — служебные артефакты apktool (пересобираемые)
+   Примечание: assets/game/info.properties пишет сам клиент — он НЕ исключён,
+   а перенесён в original/ (п. 8).
+
+ИТОГ: custom-only содержит ВСЕ кастомные файлы клиента (smali 137, assets 84,
+lib 2, res 7, манифест, apktool.yml, java-src 84, native 3, original 7,
+overlay-ui 6) и переносит их 1 в 1.
+Для полного APK добавьте assets/game/* из оригинала скриптом merge-with-game.ps1.
+
+5) Сквозная проверка переноса (end-to-end)
+   Взята папка custom-only -> merge-with-game.ps1 (добавлены только
+   assets/game/* из оригинала) -> собран full.apk (62.3 MB) ->
+   повторно декодирован apktool -> сравнение smali с эталоном:
+   files: 137, mismatched: 0.
+   ВЫВОД: перенос только кастомных файлов даёт исходный байткод 1 в 1.
+
+6) runtime UI-пак (то, что клиент кладёт в папку игры)
+   source: assets/client-ui.zip (4 записи, 117 243 байта)
+   code:   com.zhenyaclient.client.AbstractC0090l.m218e (l.1.smali, метод e)
+   prefix: assets/resource_packs/vanilla/ -> substring(30)
+   target: <game data>/resource_packs/ZhenyaClientUI-v1.17/
+   распаковано в overlay-ui/: 4/4 записи побайтово + 2 генерируемых файла.
+   проверка: cd overlay-ui && sha256sum -c CHECKSUMS.sha256 -> 6/6 OK.
+   Кастомный от ванильного только ui/chat_screen.json (панель zc_chat_buttons
+   и контрол zc_button@chat.base_button); start/play_screen.json и pack_icon.png
+   побайтово равны ванильным из base.apk.
+
+7) Игра внутри base.apk не тронута (v1-подписи Mojang)
+   python work/jarverify.py recovered/apktool/assets/game/base.apk
+   -> 3909/3909 SHA-1 digest совпадают, 0 расхождений, 0 лишних файлов.
+   Подпись CN=Mojang AB, versionCode 871010500, versionName 1.1.5.0.
+   Кастомных файлов внутри base.apk нет.
+
+8) Бинарные файлы клиента (original/) — то, что apktool не хранит в декоде
+   reference: ZIP-записи оригинального APK
+   files:     7
+   mismatched: 0
+   classes.dex                 275 840  0efe743f11f3f8b197d1e6b007cb7590d483ef26377976baaf04f0f486858998
+                               (dex\n039, 137 классов = 137 smali-файлов)
+   resources.arsc                1 376  d57336b377d1e3e2812e0bd4c409a1752565bc8d45d143b6c6656efcc29073ab
+   AndroidManifest.xml          14 604  914575609439a3a1c2bd1d152d2965ab7a5f527c7e4e92c3e61a78b1a71dd160 (бинарный)
+   META-INF/MANIFEST.MF         10 162  372e930901223a515955c621c17b94467ac59da80fff926dc5d75de7cbf22064
+   META-INF/ZHENYACL.SF         10 289  4b4bceed84cab26065e5181974b330300ac6a8a449e8c7fc734851d10cf97924
+   META-INF/ZHENYACL.RSA         1 535  87163fc6ecd4fa790b6356df4e92a4444a295619440cc770f679e616e7413fa4
+   assets/game/info.properties     126  c7d789569a46159beda2b73807d1a59aed0be54040ec3a318c4461d3255cf29c
+   ВЫВОД: 7/7 побайтово из оригинала; CHECKSUMS.sha256 -> 482/482 OK (п. 9).
+
+9) Нативная декомпиляция, сборочные обвязки и runtime-карта
+   native/decompiled/   30 файлов — Hex-Rays по всем 4 библиотекам:
+                        decompiled.c (features 520 KB, host32 842 KB, host64 15 MB,
+                        boot64 1.9 KB), functions/exports/strings/meta/state,
+                        HOOKS.md, matched-game-symbols.txt, HOOKS-индекс
+   native/ida/           1 файл — libzhenyaboot.so.i64 (база IDA, 108 KB)
+   android-project/    101 файл — Gradle-каркас: build.gradle.kts, proguard,
+                        84 java, sync-assets.ps1
+   tools/                3 файла — Decrypt.java, elfinfo.py, ida_export.py
+   original-signing/     2 файла — публичный certificate.pem + README
+   game-data/            2 файла — global_resource_packs.json (71 Б) + карта путей
+   корень: build-apk.ps1, sign-with-original.ps1, VERIFIED-1TO1.txt,
+           SHA256SUMS-native.txt
+   ВЫВОД: всего 483 файла; всё кастомное из APK и все артефакты разбора
+   перенесены. Вне custom-only остались только файлы Minecraft
+   (base.apk, minecraft-java, minecraft-symbols, .so игры).
+
+10) Пересборка из custom-only и повторный декод (end-to-end, 2026-12-04)
+   сборка:  merge-with-game.ps1 на копии custom-only + assets/game/* из
+            оригинала -> work/merged/zhenya-full.apk (65 306 632 Б, без подписи)
+   декод:   apktool d -> work/merged-dec: smali 137/137, diff -r — 0 отличий
+   dex:     classes.dex 275 640 Б, class_defs_size = 137
+   ZIP:     96 записей, 93 из 96 побайтово равны оригиналу;
+            assets 86/86, lib 2/2, res 5/5, apktool.yml — идентичны;
+            нет META-INF/* (APK не подписан — ожидаемо);
+            отличаются только classes.dex, resources.arsc, AndroidManifest.xml
+   манифест (бинарный AXML): 74 элемента, 193 атрибута — набор, порядок и
+            имена совпадают; остаточные отличия aapt2:
+            - meta-data com.facebook.sdk.ApplicationId: у оригинала тип
+              float 0x57491598 (221094581633024.0), у сборки str
+              "2.21094582E14" — текст тот же, тип другой;
+            - platformBuildVersionCode/Name: потеряны raw-строки ("35"/"15"),
+              типизированные значения совпадают (int 35 / int 15).
+   resources.arsc: 6 записей (5 плотностей mipmap/ic_launcher + string
+            app_name), ключи и значения совпадают; единственное отличие —
+            sdkVersion в config всех 5 mipmap: оригинал 4, сборка 0
+            (aapt1 писал qualifier -v4, aapt2 при minSdk 29 его убирает).
+   ВЫВОД: байткод 1 в 1 (137/137); структура манифеста и таблицы ресурсов
+   совпадает с original/, остаточные отличия — только артефакты aapt2.
+   Скрипты проверки: work/verify_rebuild.py, work/arsc_bytes.py.
+

@@ -1,0 +1,293 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: Ny6TCQEiOlFZVcYhwXuURnrFnagP/5Jtxddd58vyIGQ=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: olSCxhd5fBtnb3NPN0nnPCDZszSuFeyX8whZybW2JZs=
+
+Name: assets/NOTICE-ZhenyaClient.txt
+SHA-256-Digest: Hibt/olFYaaiO8bvISHWbmqvGua5D/D9YKDf4TETpRo=
+
+Name: assets/client-runtime-NOTICE.txt
+SHA-256-Digest: zgMA+XiePo/qLOoxIq+wPJdXj1cVHK5NFP9mRTmtygA=
+
+Name: assets/client-runtime/features.bin
+SHA-256-Digest: dNFec7MiZYIGhCzuRR6wxuyg48jGwcQrPqdZc3OnFZI=
+
+Name: assets/client-runtime/host-arm64-v8a.bin
+SHA-256-Digest: zDbYzpLtNWy0HVOhXV65cVB7eiEaKPH3eie+2qWSoVA=
+
+Name: assets/client-runtime/host-armeabi-v7a.bin
+SHA-256-Digest: TT+ISj9deXA6wX2/JuvqVdF2BPjBjIMbHDjkKxBB914=
+
+Name: assets/client-runtime/index.properties
+SHA-256-Digest: cjkYJRlprbHnkMELVEbC/qDtQOl5gyy6l+lE2+2LQOo=
+
+Name: assets/client-ui.version
+SHA-256-Digest: aVcwdybWwKRAxE6uMQvBFKxrgM28uHCEhKpo0Fo/Zvg=
+
+Name: assets/client-ui.zip
+SHA-256-Digest: 8hSCCFdizJ7rynZ8r97CBIeWTzcWMlfZURaQVPqWu9I=
+
+Name: assets/game/base.apk
+SHA-256-Digest: X0BywwwrYNd6GQ78gkB9oeY5g3F9wU1ZPoD/8raxjKQ=
+
+Name: assets/game/info.properties
+SHA-256-Digest: hRaAPM/fJGMZ6OMU2aAU+aIDU9y3pbvTr3KXESWMzSI=
+
+Name: assets/licenses/Client-MIT.txt
+SHA-256-Digest: DS1jkBHGvJOOkeBm1QAJkwKiQoMQ2VZzaGLMmUdzPJ4=
+
+Name: assets/licenses/Client-README.txt
+SHA-256-Digest: hLk+9v46KRuw7I0/hrnOU4qcptMeZsSJgIx9T7eqi2c=
+
+Name: assets/licenses/Dynarmic-LICENSE.txt
+SHA-256-Digest: dQpCTLW2MrFsPF5wavc6n6b8OZcjDlKX0taKub0dp6M=
+
+Name: assets/licenses/HiddenApiBypass-LICENSE.txt
+SHA-256-Digest: SRaNFkqbfnNlW6HPW2tNg5fuOg7rZpYMR2Aioaod7O8=
+
+Name: assets/licenses/LLVM-NDK-NOTICE.txt
+SHA-256-Digest: vqXkK9C0Z0qEWx3BfokW8udr2ykNVYGpaxbTAtae+BU=
+
+Name: assets/licenses/NOTICE.txt
+SHA-256-Digest: td3qBv6ZK/DGyITJp9303x3cFwwCcB+v6yMvzb7KDy8=
+
+Name: assets/licenses/ZhenyaClient-NOTICE.txt
+SHA-256-Digest: WDegcXzWYjzJEzOlv+qkTTg+hAK4UCLr4wwcgI7qfRU=
+
+Name: assets/licenses/fmt-LICENSE.txt
+SHA-256-Digest: jy9ZHF5tmuUcI+G2DohSYc/H+Dm0juXeYqccvOCYxe0=
+
+Name: assets/licenses/mcl-LICENSE.txt
+SHA-256-Digest: gk6IEoNg7mYx6LTIln8hSRd+FRpgwx800jBeXlxHvXg=
+
+Name: assets/licenses/oaknut-LICENSE.txt
+SHA-256-Digest: mMERFy5uu2kxhwSyjbYeXySvAwqjqhnte4Gb8H0FKD4=
+
+Name: assets/licenses/robin-map-LICENSE.txt
+SHA-256-Digest: ZAvsYHWNS7fHNx1KJGHF0Eq3bZC0XPxjE6Z3IkC54yA=
+
+Name: assets/licenses/xbyak-LICENSE.txt
+SHA-256-Digest: aVjpqmCY1cB5QM9LueIwnp+McGhRJlhocOWec6204Vw=
+
+Name: assets/licenses/zycore-LICENSE.txt
+SHA-256-Digest: eK/r6T86n80woDjx5yxB/pHDLm356jAabEatRdedEKU=
+
+Name: assets/licenses/zydis-LICENSE.txt
+SHA-256-Digest: qPeMLVukDL+JRb7MdN+EfFh5jXsRR9NreEjCQ8Seo1w=
+
+Name: assets/performance/xperia-5iii.sh
+SHA-256-Digest: 8rWYeUjnUREP9G3pfssk/tGt8gZuALi/tUOT3RVdkY0=
+
+Name: assets/skies/01-day/cubemap_0.jpg
+SHA-256-Digest: Z3Y55dBEvteFfBXDV1k3SxoHIyq/0B/JQK+NxJlKmAI=
+
+Name: assets/skies/01-day/cubemap_1.jpg
+SHA-256-Digest: 6A7y9KmhSMf/kFn+za81/T4y9kpCxEHDguMGZMFuEQg=
+
+Name: assets/skies/01-day/cubemap_2.jpg
+SHA-256-Digest: qE3L3XMNmJvrIIV14YEjfXcEr8VBR7WkhfCn7z9taOE=
+
+Name: assets/skies/01-day/cubemap_3.jpg
+SHA-256-Digest: r0Jwmagrcx9adGbD9a6uVxXMKYZDzsb9ljUVw5S+zC0=
+
+Name: assets/skies/01-day/cubemap_4.jpg
+SHA-256-Digest: 3aPCZ3sW4p4l0DSVhV5UiZNZzCFoolc6KJ9gYc1ZQog=
+
+Name: assets/skies/01-day/cubemap_5.jpg
+SHA-256-Digest: 4S10U7sqLFKja6K/FEM2MJbPxyt/SI30/P+yqG10Xyw=
+
+Name: assets/skies/02-clouds/cubemap_0.jpg
+SHA-256-Digest: 52TzhRqAagbPs+ZaQNjStKCTXuqvLbbQF1RTLrPfQuw=
+
+Name: assets/skies/02-clouds/cubemap_1.jpg
+SHA-256-Digest: 9U0EOrFwYd7lJ1YSrXshs7PgSNpUBHnKgks7j1V36k0=
+
+Name: assets/skies/02-clouds/cubemap_2.jpg
+SHA-256-Digest: GeILwSTNgck8jBLCq7/wup1xtCoDIh954XMWVTFw5N4=
+
+Name: assets/skies/02-clouds/cubemap_3.jpg
+SHA-256-Digest: lkB+mPIYVQJ9xeR6n64YuaIdg4NYPNCtanGH5fcY+kg=
+
+Name: assets/skies/02-clouds/cubemap_4.jpg
+SHA-256-Digest: k5tZBf5DLfKGRVCycm0DlF7lFuINtoNw7VqEGxKf2BU=
+
+Name: assets/skies/02-clouds/cubemap_5.jpg
+SHA-256-Digest: qP8AUeZKrLLi247XMDjx7eW15DwEHejdx22ipmpAE9o=
+
+Name: assets/skies/03-soft/cubemap_0.jpg
+SHA-256-Digest: DQss89TfTK6SDgWKaoKAEXiZQqUA50jOIncfDblwpAQ=
+
+Name: assets/skies/03-soft/cubemap_1.jpg
+SHA-256-Digest: JhhZYI2HFLRyahii4HdOTfZHTkMiIUEJ8pKxYP73NOI=
+
+Name: assets/skies/03-soft/cubemap_2.jpg
+SHA-256-Digest: X07Nv9n75jVQLoINbdVqWRLPEALfVIlsiJA7bvucGT8=
+
+Name: assets/skies/03-soft/cubemap_3.jpg
+SHA-256-Digest: 03r/c9G3F3Ku9IefYZlJKEJjPzL1jyjMJG1vJ6txDNg=
+
+Name: assets/skies/03-soft/cubemap_4.jpg
+SHA-256-Digest: tqafmkDLgI0MXJjAldJA9MsOtaOVZw+wt9FGfEpzg4I=
+
+Name: assets/skies/03-soft/cubemap_5.jpg
+SHA-256-Digest: NlmmAlN0YAKeUn+OWC+Z1jwXOX5Er5pw2PiO5UZjWHA=
+
+Name: assets/skies/04-aqua/cubemap_0.jpg
+SHA-256-Digest: RL6szzn5vP9/JkgJIrvGVgMPKeOtYbBtwX6rIJnWvTg=
+
+Name: assets/skies/04-aqua/cubemap_1.jpg
+SHA-256-Digest: 1ZddeROAn6Br07Y55DZeea5dAX4ax9Q6Zm90kC7q4bY=
+
+Name: assets/skies/04-aqua/cubemap_2.jpg
+SHA-256-Digest: 79nEWvYHUQpNVU1Ok1r4Gl5viD4u/fQCEKu8xGDnEzM=
+
+Name: assets/skies/04-aqua/cubemap_3.jpg
+SHA-256-Digest: EmtgRD9kPtSplTgy6xpaXRmQapYAwcFQCnOsLsZqaIM=
+
+Name: assets/skies/04-aqua/cubemap_4.jpg
+SHA-256-Digest: O3NnHd1riIMNEHPt7FHvIGtx2g31DY2k7SW+Chr5a6M=
+
+Name: assets/skies/04-aqua/cubemap_5.jpg
+SHA-256-Digest: DPnB/4nLPPESA2YfSCtq+femoSQDH8Mw7licUWzv/HY=
+
+Name: assets/skies/05-sunset/cubemap_0.jpg
+SHA-256-Digest: z8ajRvCymTnm8qQI0S8R8TD3h6zULrvDG1iaNtM6xHc=
+
+Name: assets/skies/05-sunset/cubemap_1.jpg
+SHA-256-Digest: WoDipbVzxTYZlFc6V/3lBpyAeEBAIjzz8HfN7KNBNAE=
+
+Name: assets/skies/05-sunset/cubemap_2.jpg
+SHA-256-Digest: poJxMGWAVXA/Bvsyi06rjKKvisW92U6KlLGyLoa0TmI=
+
+Name: assets/skies/05-sunset/cubemap_3.jpg
+SHA-256-Digest: /9aCO9PUOk2UkRkSQ46AIMfr8/bnGvykDUMVmJz0GBE=
+
+Name: assets/skies/05-sunset/cubemap_4.jpg
+SHA-256-Digest: RrGnP0NtieXnhpbmDGkfr+Ifpfv46vnQU1zUUIcCjcY=
+
+Name: assets/skies/05-sunset/cubemap_5.jpg
+SHA-256-Digest: M8FdCzQDr0ykU3PD0ch/zxuGl9qXOo4jWIIO6K3D994=
+
+Name: assets/skies/06-pink/cubemap_0.jpg
+SHA-256-Digest: l/jSrkiRyg6yVwh8iXqyB0Blm7pSHJmVxE4h0QjhCAs=
+
+Name: assets/skies/06-pink/cubemap_1.jpg
+SHA-256-Digest: ib2W1KNactA0lTxY2Yufc9iwiZMENB0bR5yjSZScNqY=
+
+Name: assets/skies/06-pink/cubemap_2.jpg
+SHA-256-Digest: Fv8PlSq7uSymmdjGteb1N6k0fgGR2U585qoESo6DVlA=
+
+Name: assets/skies/06-pink/cubemap_3.jpg
+SHA-256-Digest: 1nT7SIvLPibEIDUw70QmyDY12bwPAabc3PmVSUEG458=
+
+Name: assets/skies/06-pink/cubemap_4.jpg
+SHA-256-Digest: 6Ymai+OmUIBWtO1/J5GbSH67BDfiEb+u/ZXE0fLTkCQ=
+
+Name: assets/skies/06-pink/cubemap_5.jpg
+SHA-256-Digest: gCBnbHr9A1isn61Vuk9hZ0+SZsHQbVpoOxLei07LLMw=
+
+Name: assets/skies/07-fire/cubemap_0.jpg
+SHA-256-Digest: subdB3kG6tb1IhnnKcWklFGMGXbT7+cvrLi7lCyS/AI=
+
+Name: assets/skies/07-fire/cubemap_1.jpg
+SHA-256-Digest: nXnCjWfoZd7kUKH/MsYmrJPpste9qYY0ThO83fo6leo=
+
+Name: assets/skies/07-fire/cubemap_2.jpg
+SHA-256-Digest: psCDYRdfGr+1bFqL75yHOJlN/qp+4Qdryvni9kcW8Rs=
+
+Name: assets/skies/07-fire/cubemap_3.jpg
+SHA-256-Digest: uRHjZVEwPsMGP0NlmnbhEicSGcw1JGyGugpDKYPKjwg=
+
+Name: assets/skies/07-fire/cubemap_4.jpg
+SHA-256-Digest: mvJEKaDHdDzykFxxYOj+soKvmU3tY3+gaUPFKdtMoOc=
+
+Name: assets/skies/07-fire/cubemap_5.jpg
+SHA-256-Digest: WlM6hkrOSd3cEuiO1gSx+PQoDLLN7yP4tgQ9QitF4ow=
+
+Name: assets/skies/08-storm/cubemap_0.jpg
+SHA-256-Digest: N2V8CdVcbY+5vRdBH2q+OJJh4NeGJXAsjfoX9ZorrkE=
+
+Name: assets/skies/08-storm/cubemap_1.jpg
+SHA-256-Digest: y73RiIR1ysQPfpM/fIrGgTzIqEIXSePuFgJinaRpwvM=
+
+Name: assets/skies/08-storm/cubemap_2.jpg
+SHA-256-Digest: e38QyPcWui6MkNYuvEV8Pb35PvgJqwKCC95hWfd9PWs=
+
+Name: assets/skies/08-storm/cubemap_3.jpg
+SHA-256-Digest: NWrFTVGHiuxqHoFUC8XM4mremcPGarynitIi5TBuqa4=
+
+Name: assets/skies/08-storm/cubemap_4.jpg
+SHA-256-Digest: xcbHhjQQ/7BQKKOTtViDzkZixMSeonEAf50SsmVoEhg=
+
+Name: assets/skies/08-storm/cubemap_5.jpg
+SHA-256-Digest: lMIQvES6n+wobMJ38nKeEIIfkgyrdAgBjqjYysp0QbM=
+
+Name: assets/skies/09-space/cubemap_0.jpg
+SHA-256-Digest: VkEEwtQr/V+Kcp+Kd7i4d7nBlTQxyg49m3IGpifg0PE=
+
+Name: assets/skies/09-space/cubemap_1.jpg
+SHA-256-Digest: Q+Co03vDk/7RaIKvdeKhAWVuNF99/A2N6jfaBbP6TlI=
+
+Name: assets/skies/09-space/cubemap_2.jpg
+SHA-256-Digest: Nz3bJGm0toYzAzbj3ibd/ZtVT33SDOHs3xK6QtyN+uM=
+
+Name: assets/skies/09-space/cubemap_3.jpg
+SHA-256-Digest: 4PczHeIenYP300W4idjbs2S5HNQeNHea3sM3u+kET+c=
+
+Name: assets/skies/09-space/cubemap_4.jpg
+SHA-256-Digest: JrtE0RZ7xZ8QakNrHNH+XTCo1qh12peje0v74MCNxb8=
+
+Name: assets/skies/09-space/cubemap_5.jpg
+SHA-256-Digest: QXG/k66bq2+qSLU2jN7P1StMiQA+ZusrAc6gAZsemXY=
+
+Name: assets/skies/10-mountains/cubemap_0.jpg
+SHA-256-Digest: zezOHDKXCdwTl9zHtNGjoHCbeVbDgVc1Anv9iav3/vQ=
+
+Name: assets/skies/10-mountains/cubemap_1.jpg
+SHA-256-Digest: 9VaGupTw24zZ+JzTDORvamX3HoW1AfHN/PwwLTCcoyE=
+
+Name: assets/skies/10-mountains/cubemap_2.jpg
+SHA-256-Digest: sQ/M3AlN/ycSSMW6e9hmcPy6YqT5v9ZfUp2U3PTeYaY=
+
+Name: assets/skies/10-mountains/cubemap_3.jpg
+SHA-256-Digest: lKq1Wzz5HxrfYBYuxq4MEnPcB/C74ARI/O4Q+Ray4lU=
+
+Name: assets/skies/10-mountains/cubemap_4.jpg
+SHA-256-Digest: hY35uGxaSmg3GgtpfpDguFZQ2VPhDfGu664IKt+EnCk=
+
+Name: assets/skies/10-mountains/cubemap_5.jpg
+SHA-256-Digest: M8zN66BjsMTq2i1CM7be6Owdr2IgIUriPL9s9u9HFVA=
+
+Name: assets/zhenya_item_icons.txt
+SHA-256-Digest: H1MZOK9lR4Pe0Yc/kqg5Ny669QAUMwjG4heudyDfvvQ=
+
+Name: classes.dex
+SHA-256-Digest: 7tfbFmpyJf3QOjOR89CRes8qhUdJOtbnRC7FujSd8zM=
+
+Name: lib/arm64-v8a/libzhenyaboot.so
+SHA-256-Digest: 5eeiE4/WLTZRCeIEIxI4+4m+VL/pOdmqivQZVexHb0Y=
+
+Name: lib/armeabi-v7a/libzhenyaboot.so
+SHA-256-Digest: 1hm3XNYe7kPxLMSJebHHzzNNjs4Mx8ROMvmDoGtYQ6k=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: 59wmezApsw+fxCjZisL2TWmvLQZ3Cxe90ExMoTeppMQ=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: h/gq8f/aHgU980WJX11ch7zm/f6tyzcDDK1rCOz3Udw=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: RSPvx08BAei4aH0QxDwNTpUqfDLY4VAdtTRW3mi8SeQ=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 452IqLYnfuZvSMMa0+ZDHb4jxIaRkd8QQ3lKCtgUFY8=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: uYo/W13bCAoFcIJVeSrHK4RkWwmJ0ILEZDMe26idE9k=
+
+Name: resources.arsc
+SHA-256-Digest: vn/0ejTE+Bax92TU8JCTBA884PWG0fUOTPxXubuD52s=
+

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="com.zhenyaclient.pe115" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:maxSdkVersion="29" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <application android:allowBackup="false" android:appComponentFactory="com.zhenyaclient.host.ZhenyaHostFactory" android:debuggable="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:multiArch="true" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen" android:use32bitAbi="true" android:usesCleartextTraffic="false">
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="net.hockeyapp.android.appIdentifier" android:value="3db796c2fc084bbc907764b7deb378c5"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="2.21094582E14"/>
+        <meta-data android:name="xperiaplayoptimized_content" android:value="true"/>
+        <meta-data android:name="game_display_name" android:value="Minecraft - Pocket Edition"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="true" android:name="com.zhenyaclient.host.ZhenyaEntryActivity" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:hardwareAccelerated="true" android:launchMode="singleTask" android:name="com.mojang.minecraftpe.MainActivity" android:process=":guest" android:screenOrientation="sensorLandscape" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+            <meta-data android:name="android.app.lib_name" android:value="minecraftpe"/>
+        </activity>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.xbox.idp.ui.AuthFlowActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.xbox.idp.ui.ErrorActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.interop.xbox.ui.SignUpActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.interop.xbox.ui.SignInErrorActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.interop.xbox.ui.XUIDCreationErrorActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.interop.xbox.ui.WelcomeActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.interop.singleaccount.SingleAccountActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.authenticator.AccountAddPendingActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.internal.ui.WebFlowActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.ui.AddAccountActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.ui.SignOutActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.internal.ui.AccountPickerActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.onlineid.internal.ui.InterruptResolutionActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.xboxtcui.FbLoginShimActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.microsoft.xboxtcui.FbShareShimActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="false" android:name="com.facebook.FacebookActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Material.Light"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:excludeFromRecents="true" android:exported="true" android:name="com.zhenyaclient.client.ZhenyaImportActivity" android:process=":guest" android:taskAffinity="com.zhenyaclient.pe115.guest" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/zip"/>
+                <data android:mimeType="application/x-zip-compressed"/>
+                <data android:mimeType="application/x-zip"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/zip"/>
+                <data android:mimeType="application/x-zip-compressed"/>
+                <data android:mimeType="application/x-zip"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+                <data android:host="*"/>
+                <data android:mimeType="*/*"/>
+                <data android:pathPattern=".*\\.mcpack"/>
+                <data android:pathPattern=".*\\..*\\.mcpack"/>
+                <data android:pathPattern=".*\\..*\\..*\\.mcpack"/>
+                <data android:pathPattern=".*\\.mcaddon"/>
+                <data android:pathPattern=".*\\..*\\.mcaddon"/>
+                <data android:pathPattern=".*\\..*\\..*\\.mcaddon"/>
+                <data android:pathPattern=".*\\.mcworld"/>
+                <data android:pathPattern=".*\\..*\\.mcworld"/>
+                <data android:pathPattern=".*\\..*\\..*\\.mcworld"/>
+                <data android:pathPattern=".*\\.mctemplate"/>
+                <data android:pathPattern=".*\\..*\\.mctemplate"/>
+                <data android:pathPattern=".*\\..*\\..*\\.mctemplate"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

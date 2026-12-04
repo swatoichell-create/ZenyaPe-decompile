@@ -1,0 +1,8 @@
+0x244	Android
+0x399	__cxa_finalize
+0x3a8	__cxa_atexit
+0x3b5	__register_atfork
+0x3c7	JNI_OnLoad
+0x3d2	libc.so
+0x3df	libdl.so
+0x3e8	libzhenyaboot.so

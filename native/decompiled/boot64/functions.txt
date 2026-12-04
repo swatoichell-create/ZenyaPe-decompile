@@ -1,0 +1,14 @@
+     0	0x00004548	    16	__on_dlclose
+     1	0x00004558	     8	__emutls_unregister_key
+     2	0x00004560	     8	__on_dlclose_late
+     3	0x00004568	    20	__atexit_handler_wrapper
+     4	0x0000457c	    28	atexit
+     5	0x00004598	    16	pthread_atfork
+     6	0x000045a8	    12	JNI_OnLoad
+     7	0x000045c0	    20	sub_45C0
+     8	0x000045e0	    16	.__cxa_finalize
+     9	0x000045f0	    16	.__cxa_atexit
+    10	0x00004600	    16	.__register_atfork
+    11	0x00009000	     8	__cxa_finalize
+    12	0x00009008	     8	__cxa_atexit
+    13	0x00009010	     8	__register_atfork

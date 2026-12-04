@@ -1,0 +1,1426 @@
+00000000	     0	_ZdlPv	operator delete(void*)
+00000000	     0	__aeabi_atexit	__aeabi_atexit
+00000000	     0	__android_log_write	__android_log_write
+00000000	     0	__assert2	__assert2
+00000000	     0	__cxa_atexit	__cxa_atexit
+00000000	     0	__cxa_begin_cleanup	__cxa_begin_cleanup
+00000000	     0	__cxa_call_unexpected	__cxa_call_unexpected
+00000000	     0	__cxa_finalize	__cxa_finalize
+00000000	     0	__cxa_pure_virtual	__cxa_pure_virtual
+00000000	     0	__cxa_type_match	__cxa_type_match
+00000000	     0	__errno	__errno
+00000000	     0	__gnu_Unwind_Find_exidx	__gnu_Unwind_Find_exidx
+00000000	     0	__sF	__sF
+00000000	     0	abort	abort
+00000000	     0	accept	accept
+00000000	     0	access	access
+00000000	     0	acos	acos
+00000000	     0	asin	asin
+00000000	     0	atan2	atan2
+00000000	     0	atoi	atoi
+00000000	     0	bind	bind
+00000000	     0	calloc	calloc
+00000000	     0	close	close
+00000000	     0	connect	connect
+00000000	     0	cos	cos
+00000000	     0	cosf	cosf
+00000000	     0	dlclose	dlclose
+00000000	     0	dlerror	dlerror
+00000000	     0	dlopen	dlopen
+00000000	     0	dlsym	dlsym
+00000000	     0	exp	exp
+00000000	     0	fclose	fclose
+00000000	     0	fcntl	fcntl
+00000000	     0	feof	feof
+00000000	     0	ferror	ferror
+00000000	     0	floor	floor
+00000000	     0	fopen	fopen
+00000000	     0	fprintf	fprintf
+00000000	     0	fputc	fputc
+00000000	     0	fread	fread
+00000000	     0	free	free
+00000000	     0	freeaddrinfo	freeaddrinfo
+00000000	     0	frexp	frexp
+00000000	     0	fseek	fseek
+00000000	     0	ftell	ftell
+00000000	     0	fwrite	fwrite
+00000000	     0	getaddrinfo	getaddrinfo
+00000000	     0	getsockopt	getsockopt
+00000000	     0	gettimeofday	gettimeofday
+00000000	     0	ldexp	ldexp
+00000000	     0	listen	listen
+00000000	     0	log	log
+00000000	     0	log10	log10
+00000000	     0	log10f	log10f
+00000000	     0	malloc	malloc
+00000000	     0	memchr	memchr
+00000000	     0	memcmp	memcmp
+00000000	     0	memcpy	memcpy
+00000000	     0	memmem	memmem
+00000000	     0	memmove	memmove
+00000000	     0	memset	memset
+00000000	     0	open	open
+00000000	     0	pow	pow
+00000000	     0	powf	powf
+00000000	     0	pthread_attr_destroy	pthread_attr_destroy
+00000000	     0	pthread_attr_init	pthread_attr_init
+00000000	     0	pthread_attr_setdetachstate	pthread_attr_setdetachstate
+00000000	     0	pthread_attr_setstacksize	pthread_attr_setstacksize
+00000000	     0	pthread_create	pthread_create
+00000000	     0	pthread_mutex_destroy	pthread_mutex_destroy
+00000000	     0	pthread_mutex_init	pthread_mutex_init
+00000000	     0	pthread_mutex_lock	pthread_mutex_lock
+00000000	     0	pthread_mutex_trylock	pthread_mutex_trylock
+00000000	     0	pthread_mutex_unlock	pthread_mutex_unlock
+00000000	     0	pthread_mutexattr_init	pthread_mutexattr_init
+00000000	     0	pthread_mutexattr_settype	pthread_mutexattr_settype
+00000000	     0	pthread_once	pthread_once
+00000000	     0	pthread_self	pthread_self
+00000000	     0	qsort	qsort
+00000000	     0	raise	raise
+00000000	     0	read	read
+00000000	     0	realloc	realloc
+00000000	     0	recv	recv
+00000000	     0	rint	rint
+00000000	     0	select	select
+00000000	     0	sem_destroy	sem_destroy
+00000000	     0	sem_init	sem_init
+00000000	     0	sem_post	sem_post
+00000000	     0	sem_wait	sem_wait
+00000000	     0	send	send
+00000000	     0	setpriority	setpriority
+00000000	     0	setsockopt	setsockopt
+00000000	     0	sin	sin
+00000000	     0	sinf	sinf
+00000000	     0	socket	socket
+00000000	     0	sprintf	sprintf
+00000000	     0	sscanf	sscanf
+00000000	     0	strcmp	strcmp
+00000000	     0	strcpy	strcpy
+00000000	     0	strlen	strlen
+00000000	     0	strncmp	strncmp
+00000000	     0	strncpy	strncpy
+00000000	     0	strtol	strtol
+00000000	     0	tan	tan
+00000000	     0	usleep	usleep
+00000000	     0	vsnprintf	vsnprintf
+00015f4c	   356	FMOD_Memory_Initialize	FMOD_Memory_Initialize
+000160b0	   164	FMOD_Memory_GetStats	FMOD_Memory_GetStats
+00016154	   208	FMOD_System_Create	FMOD_System_Create
+00016224	     4	FMOD_System_Release	FMOD_System_Release
+00016228	     4	FMOD_System_SetOutput	FMOD_System_SetOutput
+0001622c	     4	FMOD_System_GetOutput	FMOD_System_GetOutput
+00016230	     4	FMOD_System_GetNumDrivers	FMOD_System_GetNumDrivers
+00016234	    12	FMOD_System_GetDriverInfo	FMOD_System_GetDriverInfo
+00016240	     4	FMOD_System_SetDriver	FMOD_System_SetDriver
+00016244	     4	FMOD_System_GetDriver	FMOD_System_GetDriver
+00016248	     4	FMOD_System_SetSoftwareChannels	FMOD_System_SetSoftwareChannels
+0001624c	     4	FMOD_System_GetSoftwareChannels	FMOD_System_GetSoftwareChannels
+00016250	     4	FMOD_System_SetSoftwareFormat	FMOD_System_SetSoftwareFormat
+00016254	     4	FMOD_System_GetSoftwareFormat	FMOD_System_GetSoftwareFormat
+00016258	     4	FMOD_System_SetDSPBufferSize	FMOD_System_SetDSPBufferSize
+0001625c	     4	FMOD_System_GetDSPBufferSize	FMOD_System_GetDSPBufferSize
+00016260	    12	FMOD_System_SetFileSystem	FMOD_System_SetFileSystem
+0001626c	     4	FMOD_System_AttachFileSystem	FMOD_System_AttachFileSystem
+00016270	     4	FMOD_System_SetAdvancedSettings	FMOD_System_SetAdvancedSettings
+00016274	     4	FMOD_System_GetAdvancedSettings	FMOD_System_GetAdvancedSettings
+00016278	     4	FMOD_System_SetCallback	FMOD_System_SetCallback
+0001627c	     4	FMOD_System_SetPluginPath	FMOD_System_SetPluginPath
+00016280	     4	FMOD_System_LoadPlugin	FMOD_System_LoadPlugin
+00016284	     4	FMOD_System_UnloadPlugin	FMOD_System_UnloadPlugin
+00016288	     4	FMOD_System_GetNumPlugins	FMOD_System_GetNumPlugins
+0001628c	     4	FMOD_System_GetPluginHandle	FMOD_System_GetPluginHandle
+00016290	     4	FMOD_System_GetPluginInfo	FMOD_System_GetPluginInfo
+00016294	     4	FMOD_System_SetOutputByPlugin	FMOD_System_SetOutputByPlugin
+00016298	     4	FMOD_System_GetOutputByPlugin	FMOD_System_GetOutputByPlugin
+0001629c	     4	FMOD_System_CreateDSPByPlugin	FMOD_System_CreateDSPByPlugin
+000162a0	     4	FMOD_System_GetDSPInfoByPlugin	FMOD_System_GetDSPInfoByPlugin
+000162a4	     4	FMOD_System_RegisterCodec	FMOD_System_RegisterCodec
+000162a8	     4	FMOD_System_RegisterDSP	FMOD_System_RegisterDSP
+000162ac	     4	FMOD_System_RegisterOutput	FMOD_System_RegisterOutput
+000162b0	     4	FMOD_System_Init	FMOD_System_Init
+000162b4	     4	FMOD_System_Close	FMOD_System_Close
+000162b8	     4	FMOD_System_Update	FMOD_System_Update
+000162bc	    20	FMOD_System_SetSpeakerPosition	FMOD_System_SetSpeakerPosition
+000162d0	    52	FMOD_System_GetSpeakerPosition	FMOD_System_GetSpeakerPosition
+00016304	     4	FMOD_System_SetStreamBufferSize	FMOD_System_SetStreamBufferSize
+00016308	     4	FMOD_System_GetStreamBufferSize	FMOD_System_GetStreamBufferSize
+0001630c	     4	FMOD_System_Set3DSettings	FMOD_System_Set3DSettings
+00016310	     4	FMOD_System_Get3DSettings	FMOD_System_Get3DSettings
+00016314	     4	FMOD_System_Set3DNumListeners	FMOD_System_Set3DNumListeners
+00016318	     4	FMOD_System_Get3DNumListeners	FMOD_System_Get3DNumListeners
+0001631c	     4	FMOD_System_Set3DListenerAttributes	FMOD_System_Set3DListenerAttributes
+00016320	     4	FMOD_System_Get3DListenerAttributes	FMOD_System_Get3DListenerAttributes
+00016324	     4	FMOD_System_Set3DRolloffCallback	FMOD_System_Set3DRolloffCallback
+00016328	     4	FMOD_System_MixerSuspend	FMOD_System_MixerSuspend
+0001632c	     4	FMOD_System_MixerResume	FMOD_System_MixerResume
+00016330	     4	FMOD_System_GetDefaultMixMatrix	FMOD_System_GetDefaultMixMatrix
+00016334	     4	FMOD_System_GetSpeakerModeChannels	FMOD_System_GetSpeakerModeChannels
+00016338	     4	FMOD_System_GetVersion	FMOD_System_GetVersion
+0001633c	     4	FMOD_System_GetOutputHandle	FMOD_System_GetOutputHandle
+00016340	     4	FMOD_System_GetChannelsPlaying	FMOD_System_GetChannelsPlaying
+00016344	     4	FMOD_System_GetCPUUsage	FMOD_System_GetCPUUsage
+00016348	     4	FMOD_System_GetSoundRAM	FMOD_System_GetSoundRAM
+0001634c	     4	FMOD_System_CreateSound	FMOD_System_CreateSound
+00016350	     4	FMOD_System_CreateStream	FMOD_System_CreateStream
+00016354	     4	FMOD_System_CreateDSP	FMOD_System_CreateDSP
+00016358	     4	FMOD_System_CreateDSPByType	FMOD_System_CreateDSPByType
+0001635c	     4	FMOD_System_CreateChannelGroup	FMOD_System_CreateChannelGroup
+00016360	     4	FMOD_System_CreateSoundGroup	FMOD_System_CreateSoundGroup
+00016364	     4	FMOD_System_CreateReverb3D	FMOD_System_CreateReverb3D
+00016368	    12	FMOD_System_PlaySound	FMOD_System_PlaySound
+00016374	    12	FMOD_System_PlayDSP	FMOD_System_PlayDSP
+00016380	     4	FMOD_System_GetChannel	FMOD_System_GetChannel
+00016384	     4	FMOD_System_GetMasterChannelGroup	FMOD_System_GetMasterChannelGroup
+00016388	     4	FMOD_System_GetMasterSoundGroup	FMOD_System_GetMasterSoundGroup
+0001638c	    20	FMOD_System_AttachChannelGroupToPort	FMOD_System_AttachChannelGroupToPort
+000163a0	     4	FMOD_System_DetachChannelGroupFromPort	FMOD_System_DetachChannelGroupFromPort
+000163a4	     4	FMOD_System_SetReverbProperties	FMOD_System_SetReverbProperties
+000163a8	     4	FMOD_System_GetReverbProperties	FMOD_System_GetReverbProperties
+000163ac	     4	FMOD_System_LockDSP	FMOD_System_LockDSP
+000163b0	     4	FMOD_System_UnlockDSP	FMOD_System_UnlockDSP
+000163b4	     4	FMOD_System_GetRecordNumDrivers	FMOD_System_GetRecordNumDrivers
+000163b8	    12	FMOD_System_GetRecordDriverInfo	FMOD_System_GetRecordDriverInfo
+000163c4	     4	FMOD_System_GetRecordPosition	FMOD_System_GetRecordPosition
+000163c8	    12	FMOD_System_RecordStart	FMOD_System_RecordStart
+000163d4	     4	FMOD_System_RecordStop	FMOD_System_RecordStop
+000163d8	    48	FMOD_System_IsRecording	FMOD_System_IsRecording
+00016408	     4	FMOD_System_CreateGeometry	FMOD_System_CreateGeometry
+0001640c	     4	FMOD_System_SetGeometrySettings	FMOD_System_SetGeometrySettings
+00016410	     4	FMOD_System_GetGeometrySettings	FMOD_System_GetGeometrySettings
+00016414	     4	FMOD_System_LoadGeometry	FMOD_System_LoadGeometry
+00016418	     4	FMOD_System_GetGeometryOcclusion	FMOD_System_GetGeometryOcclusion
+0001641c	     4	FMOD_System_SetNetworkProxy	FMOD_System_SetNetworkProxy
+00016420	     4	FMOD_System_GetNetworkProxy	FMOD_System_GetNetworkProxy
+00016424	     4	FMOD_System_SetNetworkTimeout	FMOD_System_SetNetworkTimeout
+00016428	     4	FMOD_System_GetNetworkTimeout	FMOD_System_GetNetworkTimeout
+0001642c	     4	FMOD_System_SetUserData	FMOD_System_SetUserData
+00016430	     4	FMOD_System_GetUserData	FMOD_System_GetUserData
+00016434	    20	FMOD_Sound_Release	FMOD_Sound_Release
+00016448	    20	FMOD_Sound_GetSystemObject	FMOD_Sound_GetSystemObject
+0001645c	    32	FMOD_Sound_Lock	FMOD_Sound_Lock
+0001647c	    20	FMOD_Sound_Unlock	FMOD_Sound_Unlock
+00016490	    20	FMOD_Sound_SetDefaults	FMOD_Sound_SetDefaults
+000164a4	    20	FMOD_Sound_GetDefaults	FMOD_Sound_GetDefaults
+000164b8	    20	FMOD_Sound_Set3DMinMaxDistance	FMOD_Sound_Set3DMinMaxDistance
+000164cc	    20	FMOD_Sound_Get3DMinMaxDistance	FMOD_Sound_Get3DMinMaxDistance
+000164e0	    20	FMOD_Sound_Set3DConeSettings	FMOD_Sound_Set3DConeSettings
+000164f4	    20	FMOD_Sound_Get3DConeSettings	FMOD_Sound_Get3DConeSettings
+00016508	    20	FMOD_Sound_Set3DCustomRolloff	FMOD_Sound_Set3DCustomRolloff
+0001651c	    20	FMOD_Sound_Get3DCustomRolloff	FMOD_Sound_Get3DCustomRolloff
+00016530	    20	FMOD_Sound_SetSubSound	FMOD_Sound_SetSubSound
+00016544	    20	FMOD_Sound_GetSubSound	FMOD_Sound_GetSubSound
+00016558	    20	FMOD_Sound_GetSubSoundParent	FMOD_Sound_GetSubSoundParent
+0001656c	    20	FMOD_Sound_GetName	FMOD_Sound_GetName
+00016580	    20	FMOD_Sound_GetLength	FMOD_Sound_GetLength
+00016594	    20	FMOD_Sound_GetFormat	FMOD_Sound_GetFormat
+000165a8	    20	FMOD_Sound_GetNumSubSounds	FMOD_Sound_GetNumSubSounds
+000165bc	    20	FMOD_Sound_GetNumTags	FMOD_Sound_GetNumTags
+000165d0	    20	FMOD_Sound_GetTag	FMOD_Sound_GetTag
+000165e4	    92	FMOD_Sound_GetOpenState	FMOD_Sound_GetOpenState
+00016640	    20	FMOD_Sound_ReadData	FMOD_Sound_ReadData
+00016654	    20	FMOD_Sound_SeekData	FMOD_Sound_SeekData
+00016668	    20	FMOD_Sound_SetSoundGroup	FMOD_Sound_SetSoundGroup
+0001667c	    20	FMOD_Sound_GetSoundGroup	FMOD_Sound_GetSoundGroup
+00016690	    20	FMOD_Sound_GetNumSyncPoints	FMOD_Sound_GetNumSyncPoints
+000166a4	    20	FMOD_Sound_GetSyncPoint	FMOD_Sound_GetSyncPoint
+000166b8	    32	FMOD_Sound_GetSyncPointInfo	FMOD_Sound_GetSyncPointInfo
+000166d8	    20	FMOD_Sound_AddSyncPoint	FMOD_Sound_AddSyncPoint
+000166ec	    20	FMOD_Sound_DeleteSyncPoint	FMOD_Sound_DeleteSyncPoint
+00016700	    20	FMOD_Sound_SetMode	FMOD_Sound_SetMode
+00016714	    20	FMOD_Sound_GetMode	FMOD_Sound_GetMode
+00016728	    20	FMOD_Sound_SetLoopCount	FMOD_Sound_SetLoopCount
+0001673c	    20	FMOD_Sound_GetLoopCount	FMOD_Sound_GetLoopCount
+00016750	    20	FMOD_Sound_SetLoopPoints	FMOD_Sound_SetLoopPoints
+00016764	    20	FMOD_Sound_GetLoopPoints	FMOD_Sound_GetLoopPoints
+00016778	    20	FMOD_Sound_GetMusicNumChannels	FMOD_Sound_GetMusicNumChannels
+0001678c	    20	FMOD_Sound_SetMusicChannelVolume	FMOD_Sound_SetMusicChannelVolume
+000167a0	    20	FMOD_Sound_GetMusicChannelVolume	FMOD_Sound_GetMusicChannelVolume
+000167b4	    20	FMOD_Sound_SetMusicSpeed	FMOD_Sound_SetMusicSpeed
+000167c8	    20	FMOD_Sound_GetMusicSpeed	FMOD_Sound_GetMusicSpeed
+000167dc	    20	FMOD_Sound_SetUserData	FMOD_Sound_SetUserData
+000167f0	    20	FMOD_Sound_GetUserData	FMOD_Sound_GetUserData
+00016804	    20	FMOD_Channel_GetSystemObject	FMOD_Channel_GetSystemObject
+00016818	    20	FMOD_Channel_Stop	FMOD_Channel_Stop
+0001682c	    28	FMOD_Channel_SetPaused	FMOD_Channel_SetPaused
+00016848	    52	FMOD_Channel_GetPaused	FMOD_Channel_GetPaused
+0001687c	    20	FMOD_Channel_SetVolume	FMOD_Channel_SetVolume
+00016890	    20	FMOD_Channel_GetVolume	FMOD_Channel_GetVolume
+000168a4	    28	FMOD_Channel_SetVolumeRamp	FMOD_Channel_SetVolumeRamp
+000168c0	    52	FMOD_Channel_GetVolumeRamp	FMOD_Channel_GetVolumeRamp
+000168f4	    20	FMOD_Channel_GetAudibility	FMOD_Channel_GetAudibility
+00016908	    20	FMOD_Channel_SetPitch	FMOD_Channel_SetPitch
+0001691c	    20	FMOD_Channel_GetPitch	FMOD_Channel_GetPitch
+00016930	    28	FMOD_Channel_SetMute	FMOD_Channel_SetMute
+0001694c	    52	FMOD_Channel_GetMute	FMOD_Channel_GetMute
+00016980	    20	FMOD_Channel_SetReverbProperties	FMOD_Channel_SetReverbProperties
+00016994	    20	FMOD_Channel_GetReverbProperties	FMOD_Channel_GetReverbProperties
+000169a8	    20	FMOD_Channel_SetLowPassGain	FMOD_Channel_SetLowPassGain
+000169bc	    20	FMOD_Channel_GetLowPassGain	FMOD_Channel_GetLowPassGain
+000169d0	    20	FMOD_Channel_SetMode	FMOD_Channel_SetMode
+000169e4	    20	FMOD_Channel_GetMode	FMOD_Channel_GetMode
+000169f8	    20	FMOD_Channel_SetCallback	FMOD_Channel_SetCallback
+00016a0c	    52	FMOD_Channel_IsPlaying	FMOD_Channel_IsPlaying
+00016a40	    20	FMOD_Channel_SetPan	FMOD_Channel_SetPan
+00016a54	    32	FMOD_Channel_SetMixLevelsOutput	FMOD_Channel_SetMixLevelsOutput
+00016a74	    20	FMOD_Channel_SetMixLevelsInput	FMOD_Channel_SetMixLevelsInput
+00016a88	    20	FMOD_Channel_SetMixMatrix	FMOD_Channel_SetMixMatrix
+00016a9c	    20	FMOD_Channel_GetMixMatrix	FMOD_Channel_GetMixMatrix
+00016ab0	    20	FMOD_Channel_GetDSPClock	FMOD_Channel_GetDSPClock
+00016ac4	    48	FMOD_Channel_SetDelay	FMOD_Channel_SetDelay
+00016af4	    52	FMOD_Channel_GetDelay	FMOD_Channel_GetDelay
+00016b28	    20	FMOD_Channel_AddFadePoint	FMOD_Channel_AddFadePoint
+00016b3c	    20	FMOD_Channel_SetFadePointRamp	FMOD_Channel_SetFadePointRamp
+00016b50	    32	FMOD_Channel_RemoveFadePoints	FMOD_Channel_RemoveFadePoints
+00016b70	    20	FMOD_Channel_GetFadePoints	FMOD_Channel_GetFadePoints
+00016b84	    20	FMOD_Channel_GetDSP	FMOD_Channel_GetDSP
+00016b98	    20	FMOD_Channel_AddDSP	FMOD_Channel_AddDSP
+00016bac	    20	FMOD_Channel_RemoveDSP	FMOD_Channel_RemoveDSP
+00016bc0	    20	FMOD_Channel_GetNumDSPs	FMOD_Channel_GetNumDSPs
+00016bd4	    20	FMOD_Channel_SetDSPIndex	FMOD_Channel_SetDSPIndex
+00016be8	    20	FMOD_Channel_GetDSPIndex	FMOD_Channel_GetDSPIndex
+00016bfc	    20	FMOD_Channel_OverridePanDSP	FMOD_Channel_OverridePanDSP
+00016c10	    20	FMOD_Channel_Set3DAttributes	FMOD_Channel_Set3DAttributes
+00016c24	    20	FMOD_Channel_Get3DAttributes	FMOD_Channel_Get3DAttributes
+00016c38	    20	FMOD_Channel_Set3DMinMaxDistance	FMOD_Channel_Set3DMinMaxDistance
+00016c4c	    20	FMOD_Channel_Get3DMinMaxDistance	FMOD_Channel_Get3DMinMaxDistance
+00016c60	    20	FMOD_Channel_Set3DConeSettings	FMOD_Channel_Set3DConeSettings
+00016c74	    20	FMOD_Channel_Get3DConeSettings	FMOD_Channel_Get3DConeSettings
+00016c88	    20	FMOD_Channel_Set3DConeOrientation	FMOD_Channel_Set3DConeOrientation
+00016c9c	    20	FMOD_Channel_Get3DConeOrientation	FMOD_Channel_Get3DConeOrientation
+00016cb0	    20	FMOD_Channel_Set3DCustomRolloff	FMOD_Channel_Set3DCustomRolloff
+00016cc4	    20	FMOD_Channel_Get3DCustomRolloff	FMOD_Channel_Get3DCustomRolloff
+00016cd8	    20	FMOD_Channel_Set3DOcclusion	FMOD_Channel_Set3DOcclusion
+00016cec	    20	FMOD_Channel_Get3DOcclusion	FMOD_Channel_Get3DOcclusion
+00016d00	    20	FMOD_Channel_Set3DSpread	FMOD_Channel_Set3DSpread
+00016d14	    20	FMOD_Channel_Get3DSpread	FMOD_Channel_Get3DSpread
+00016d28	    20	FMOD_Channel_Set3DLevel	FMOD_Channel_Set3DLevel
+00016d3c	    20	FMOD_Channel_Get3DLevel	FMOD_Channel_Get3DLevel
+00016d50	    20	FMOD_Channel_Set3DDopplerLevel	FMOD_Channel_Set3DDopplerLevel
+00016d64	    20	FMOD_Channel_Get3DDopplerLevel	FMOD_Channel_Get3DDopplerLevel
+00016d78	    28	FMOD_Channel_Set3DDistanceFilter	FMOD_Channel_Set3DDistanceFilter
+00016d94	    52	FMOD_Channel_Get3DDistanceFilter	FMOD_Channel_Get3DDistanceFilter
+00016dc8	    20	FMOD_Channel_SetUserData	FMOD_Channel_SetUserData
+00016ddc	    20	FMOD_Channel_GetUserData	FMOD_Channel_GetUserData
+00016df0	    20	FMOD_Channel_SetFrequency	FMOD_Channel_SetFrequency
+00016e04	    20	FMOD_Channel_GetFrequency	FMOD_Channel_GetFrequency
+00016e18	    20	FMOD_Channel_SetPriority	FMOD_Channel_SetPriority
+00016e2c	    20	FMOD_Channel_GetPriority	FMOD_Channel_GetPriority
+00016e40	    20	FMOD_Channel_SetPosition	FMOD_Channel_SetPosition
+00016e54	    20	FMOD_Channel_GetPosition	FMOD_Channel_GetPosition
+00016e68	    20	FMOD_Channel_SetChannelGroup	FMOD_Channel_SetChannelGroup
+00016e7c	    20	FMOD_Channel_GetChannelGroup	FMOD_Channel_GetChannelGroup
+00016e90	    20	FMOD_Channel_SetLoopCount	FMOD_Channel_SetLoopCount
+00016ea4	    20	FMOD_Channel_GetLoopCount	FMOD_Channel_GetLoopCount
+00016eb8	    20	FMOD_Channel_SetLoopPoints	FMOD_Channel_SetLoopPoints
+00016ecc	    20	FMOD_Channel_GetLoopPoints	FMOD_Channel_GetLoopPoints
+00016ee0	    52	FMOD_Channel_IsVirtual	FMOD_Channel_IsVirtual
+00016f14	    20	FMOD_Channel_GetCurrentSound	FMOD_Channel_GetCurrentSound
+00016f28	    20	FMOD_Channel_GetIndex	FMOD_Channel_GetIndex
+00016f3c	    20	FMOD_ChannelGroup_GetSystemObject	FMOD_ChannelGroup_GetSystemObject
+00016f50	    20	FMOD_ChannelGroup_Stop	FMOD_ChannelGroup_Stop
+00016f64	    28	FMOD_ChannelGroup_SetPaused	FMOD_ChannelGroup_SetPaused
+00016f80	    64	FMOD_ChannelGroup_GetPaused	FMOD_ChannelGroup_GetPaused
+00016fc0	    20	FMOD_ChannelGroup_SetVolume	FMOD_ChannelGroup_SetVolume
+00016fd4	    20	FMOD_ChannelGroup_GetVolume	FMOD_ChannelGroup_GetVolume
+00016fe8	    28	FMOD_ChannelGroup_SetVolumeRamp	FMOD_ChannelGroup_SetVolumeRamp
+00017004	    64	FMOD_ChannelGroup_GetVolumeRamp	FMOD_ChannelGroup_GetVolumeRamp
+00017044	    20	FMOD_ChannelGroup_GetAudibility	FMOD_ChannelGroup_GetAudibility
+00017058	    20	FMOD_ChannelGroup_SetPitch	FMOD_ChannelGroup_SetPitch
+0001706c	    20	FMOD_ChannelGroup_GetPitch	FMOD_ChannelGroup_GetPitch
+00017080	    28	FMOD_ChannelGroup_SetMute	FMOD_ChannelGroup_SetMute
+0001709c	    64	FMOD_ChannelGroup_GetMute	FMOD_ChannelGroup_GetMute
+000170dc	    20	FMOD_ChannelGroup_SetReverbProperties	FMOD_ChannelGroup_SetReverbProperties
+000170f0	    20	FMOD_ChannelGroup_GetReverbProperties	FMOD_ChannelGroup_GetReverbProperties
+00017104	    20	FMOD_ChannelGroup_SetLowPassGain	FMOD_ChannelGroup_SetLowPassGain
+00017118	    20	FMOD_ChannelGroup_GetLowPassGain	FMOD_ChannelGroup_GetLowPassGain
+0001712c	    20	FMOD_ChannelGroup_SetMode	FMOD_ChannelGroup_SetMode
+00017140	    20	FMOD_ChannelGroup_GetMode	FMOD_ChannelGroup_GetMode
+00017154	    20	FMOD_ChannelGroup_SetCallback	FMOD_ChannelGroup_SetCallback
+00017168	    64	FMOD_ChannelGroup_IsPlaying	FMOD_ChannelGroup_IsPlaying
+000171a8	    20	FMOD_ChannelGroup_SetPan	FMOD_ChannelGroup_SetPan
+000171bc	    32	FMOD_ChannelGroup_SetMixLevelsOutput	FMOD_ChannelGroup_SetMixLevelsOutput
+000171dc	    20	FMOD_ChannelGroup_SetMixLevelsInput	FMOD_ChannelGroup_SetMixLevelsInput
+000171f0	    20	FMOD_ChannelGroup_SetMixMatrix	FMOD_ChannelGroup_SetMixMatrix
+00017204	    20	FMOD_ChannelGroup_GetMixMatrix	FMOD_ChannelGroup_GetMixMatrix
+00017218	    20	FMOD_ChannelGroup_GetDSPClock	FMOD_ChannelGroup_GetDSPClock
+0001722c	    48	FMOD_ChannelGroup_SetDelay	FMOD_ChannelGroup_SetDelay
+0001725c	    64	FMOD_ChannelGroup_GetDelay	FMOD_ChannelGroup_GetDelay
+0001729c	    20	FMOD_ChannelGroup_AddFadePoint	FMOD_ChannelGroup_AddFadePoint
+000172b0	    20	FMOD_ChannelGroup_SetFadePointRamp	FMOD_ChannelGroup_SetFadePointRamp
+000172c4	    32	FMOD_ChannelGroup_RemoveFadePoints	FMOD_ChannelGroup_RemoveFadePoints
+000172e4	    20	FMOD_ChannelGroup_GetFadePoints	FMOD_ChannelGroup_GetFadePoints
+000172f8	    20	FMOD_ChannelGroup_GetDSP	FMOD_ChannelGroup_GetDSP
+0001730c	    20	FMOD_ChannelGroup_AddDSP	FMOD_ChannelGroup_AddDSP
+00017320	    20	FMOD_ChannelGroup_RemoveDSP	FMOD_ChannelGroup_RemoveDSP
+00017334	    20	FMOD_ChannelGroup_GetNumDSPs	FMOD_ChannelGroup_GetNumDSPs
+00017348	    20	FMOD_ChannelGroup_SetDSPIndex	FMOD_ChannelGroup_SetDSPIndex
+0001735c	    20	FMOD_ChannelGroup_GetDSPIndex	FMOD_ChannelGroup_GetDSPIndex
+00017370	    20	FMOD_ChannelGroup_OverridePanDSP	FMOD_ChannelGroup_OverridePanDSP
+00017384	    20	FMOD_ChannelGroup_Set3DAttributes	FMOD_ChannelGroup_Set3DAttributes
+00017398	    20	FMOD_ChannelGroup_Get3DAttributes	FMOD_ChannelGroup_Get3DAttributes
+000173ac	    20	FMOD_ChannelGroup_Set3DMinMaxDistance	FMOD_ChannelGroup_Set3DMinMaxDistance
+000173c0	    20	FMOD_ChannelGroup_Get3DMinMaxDistance	FMOD_ChannelGroup_Get3DMinMaxDistance
+000173d4	    20	FMOD_ChannelGroup_Set3DConeSettings	FMOD_ChannelGroup_Set3DConeSettings
+000173e8	    20	FMOD_ChannelGroup_Get3DConeSettings	FMOD_ChannelGroup_Get3DConeSettings
+000173fc	    20	FMOD_ChannelGroup_Set3DConeOrientation	FMOD_ChannelGroup_Set3DConeOrientation
+00017410	    20	FMOD_ChannelGroup_Get3DConeOrientation	FMOD_ChannelGroup_Get3DConeOrientation
+00017424	    20	FMOD_ChannelGroup_Set3DCustomRolloff	FMOD_ChannelGroup_Set3DCustomRolloff
+00017438	    20	FMOD_ChannelGroup_Get3DCustomRolloff	FMOD_ChannelGroup_Get3DCustomRolloff
+0001744c	    20	FMOD_ChannelGroup_Set3DOcclusion	FMOD_ChannelGroup_Set3DOcclusion
+00017460	    20	FMOD_ChannelGroup_Get3DOcclusion	FMOD_ChannelGroup_Get3DOcclusion
+00017474	    20	FMOD_ChannelGroup_Set3DSpread	FMOD_ChannelGroup_Set3DSpread
+00017488	    20	FMOD_ChannelGroup_Get3DSpread	FMOD_ChannelGroup_Get3DSpread
+0001749c	    20	FMOD_ChannelGroup_Set3DLevel	FMOD_ChannelGroup_Set3DLevel
+000174b0	    20	FMOD_ChannelGroup_Get3DLevel	FMOD_ChannelGroup_Get3DLevel
+000174c4	    20	FMOD_ChannelGroup_Set3DDopplerLevel	FMOD_ChannelGroup_Set3DDopplerLevel
+000174d8	    20	FMOD_ChannelGroup_Get3DDopplerLevel	FMOD_ChannelGroup_Get3DDopplerLevel
+000174ec	    28	FMOD_ChannelGroup_Set3DDistanceFilter	FMOD_ChannelGroup_Set3DDistanceFilter
+00017508	    64	FMOD_ChannelGroup_Get3DDistanceFilter	FMOD_ChannelGroup_Get3DDistanceFilter
+00017548	    20	FMOD_ChannelGroup_SetUserData	FMOD_ChannelGroup_SetUserData
+0001755c	    20	FMOD_ChannelGroup_GetUserData	FMOD_ChannelGroup_GetUserData
+00017570	    20	FMOD_ChannelGroup_Release	FMOD_ChannelGroup_Release
+00017584	    28	FMOD_ChannelGroup_AddGroup	FMOD_ChannelGroup_AddGroup
+000175a0	    20	FMOD_ChannelGroup_GetNumGroups	FMOD_ChannelGroup_GetNumGroups
+000175b4	    20	FMOD_ChannelGroup_GetGroup	FMOD_ChannelGroup_GetGroup
+000175c8	    20	FMOD_ChannelGroup_GetParentGroup	FMOD_ChannelGroup_GetParentGroup
+000175dc	    20	FMOD_ChannelGroup_GetName	FMOD_ChannelGroup_GetName
+000175f0	    20	FMOD_ChannelGroup_GetNumChannels	FMOD_ChannelGroup_GetNumChannels
+00017604	    20	FMOD_ChannelGroup_GetChannel	FMOD_ChannelGroup_GetChannel
+00017618	    20	FMOD_SoundGroup_Release	FMOD_SoundGroup_Release
+0001762c	    20	FMOD_SoundGroup_GetSystemObject	FMOD_SoundGroup_GetSystemObject
+00017640	    20	FMOD_SoundGroup_SetMaxAudible	FMOD_SoundGroup_SetMaxAudible
+00017654	    20	FMOD_SoundGroup_GetMaxAudible	FMOD_SoundGroup_GetMaxAudible
+00017668	    20	FMOD_SoundGroup_SetMaxAudibleBehavior	FMOD_SoundGroup_SetMaxAudibleBehavior
+0001767c	    20	FMOD_SoundGroup_GetMaxAudibleBehavior	FMOD_SoundGroup_GetMaxAudibleBehavior
+00017690	    20	FMOD_SoundGroup_SetMuteFadeSpeed	FMOD_SoundGroup_SetMuteFadeSpeed
+000176a4	    20	FMOD_SoundGroup_GetMuteFadeSpeed	FMOD_SoundGroup_GetMuteFadeSpeed
+000176b8	    20	FMOD_SoundGroup_SetVolume	FMOD_SoundGroup_SetVolume
+000176cc	    20	FMOD_SoundGroup_GetVolume	FMOD_SoundGroup_GetVolume
+000176e0	    20	FMOD_SoundGroup_Stop	FMOD_SoundGroup_Stop
+000176f4	    20	FMOD_SoundGroup_GetName	FMOD_SoundGroup_GetName
+00017708	    20	FMOD_SoundGroup_GetNumSounds	FMOD_SoundGroup_GetNumSounds
+0001771c	    20	FMOD_SoundGroup_GetSound	FMOD_SoundGroup_GetSound
+00017730	    20	FMOD_SoundGroup_GetNumPlaying	FMOD_SoundGroup_GetNumPlaying
+00017744	    20	FMOD_SoundGroup_SetUserData	FMOD_SoundGroup_SetUserData
+00017758	    20	FMOD_SoundGroup_GetUserData	FMOD_SoundGroup_GetUserData
+0001776c	    20	FMOD_DSP_Release	FMOD_DSP_Release
+00017780	    20	FMOD_DSP_GetSystemObject	FMOD_DSP_GetSystemObject
+00017794	    20	FMOD_DSP_AddInput	FMOD_DSP_AddInput
+000177a8	    20	FMOD_DSP_DisconnectFrom	FMOD_DSP_DisconnectFrom
+000177bc	    36	FMOD_DSP_DisconnectAll	FMOD_DSP_DisconnectAll
+000177e0	    20	FMOD_DSP_GetNumInputs	FMOD_DSP_GetNumInputs
+000177f4	    20	FMOD_DSP_GetNumOutputs	FMOD_DSP_GetNumOutputs
+00017808	    20	FMOD_DSP_GetInput	FMOD_DSP_GetInput
+0001781c	    20	FMOD_DSP_GetOutput	FMOD_DSP_GetOutput
+00017830	    28	FMOD_DSP_SetActive	FMOD_DSP_SetActive
+0001784c	    64	FMOD_DSP_GetActive	FMOD_DSP_GetActive
+0001788c	    28	FMOD_DSP_SetBypass	FMOD_DSP_SetBypass
+000178a8	    64	FMOD_DSP_GetBypass	FMOD_DSP_GetBypass
+000178e8	    20	FMOD_DSP_SetWetDryMix	FMOD_DSP_SetWetDryMix
+000178fc	    20	FMOD_DSP_GetWetDryMix	FMOD_DSP_GetWetDryMix
+00017910	    20	FMOD_DSP_SetChannelFormat	FMOD_DSP_SetChannelFormat
+00017924	    20	FMOD_DSP_GetChannelFormat	FMOD_DSP_GetChannelFormat
+00017938	    32	FMOD_DSP_GetOutputChannelFormat	FMOD_DSP_GetOutputChannelFormat
+00017958	    20	FMOD_DSP_Reset	FMOD_DSP_Reset
+0001796c	    20	FMOD_DSP_SetParameterFloat	FMOD_DSP_SetParameterFloat
+00017980	    20	FMOD_DSP_SetParameterInt	FMOD_DSP_SetParameterInt
+00017994	    28	FMOD_DSP_SetParameterBool	FMOD_DSP_SetParameterBool
+000179b0	    20	FMOD_DSP_SetParameterData	FMOD_DSP_SetParameterData
+000179c4	    20	FMOD_DSP_GetParameterFloat	FMOD_DSP_GetParameterFloat
+000179d8	    20	FMOD_DSP_GetParameterInt	FMOD_DSP_GetParameterInt
+000179ec	    72	FMOD_DSP_GetParameterBool	FMOD_DSP_GetParameterBool
+00017a34	    32	FMOD_DSP_GetParameterData	FMOD_DSP_GetParameterData
+00017a54	    20	FMOD_DSP_GetNumParameters	FMOD_DSP_GetNumParameters
+00017a68	    20	FMOD_DSP_GetParameterInfo	FMOD_DSP_GetParameterInfo
+00017a7c	    20	FMOD_DSP_GetDataParameterIndex	FMOD_DSP_GetDataParameterIndex
+00017a90	    28	FMOD_DSP_ShowConfigDialog	FMOD_DSP_ShowConfigDialog
+00017aac	    32	FMOD_DSP_GetInfo	FMOD_DSP_GetInfo
+00017acc	    20	FMOD_DSP_GetType	FMOD_DSP_GetType
+00017ae0	    64	FMOD_DSP_GetIdle	FMOD_DSP_GetIdle
+00017b20	    20	FMOD_DSP_SetUserData	FMOD_DSP_SetUserData
+00017b34	    20	FMOD_DSP_GetUserData	FMOD_DSP_GetUserData
+00017b48	    36	FMOD_DSP_SetMeteringEnabled	FMOD_DSP_SetMeteringEnabled
+00017b6c	    88	FMOD_DSP_GetMeteringEnabled	FMOD_DSP_GetMeteringEnabled
+00017bc4	    20	FMOD_DSP_GetMeteringInfo	FMOD_DSP_GetMeteringInfo
+00017bd8	    20	FMOD_DSPConnection_GetInput	FMOD_DSPConnection_GetInput
+00017bec	    20	FMOD_DSPConnection_GetOutput	FMOD_DSPConnection_GetOutput
+00017c00	    20	FMOD_DSPConnection_SetMix	FMOD_DSPConnection_SetMix
+00017c14	    20	FMOD_DSPConnection_GetMix	FMOD_DSPConnection_GetMix
+00017c28	    20	FMOD_DSPConnection_SetMixMatrix	FMOD_DSPConnection_SetMixMatrix
+00017c3c	    20	FMOD_DSPConnection_GetMixMatrix	FMOD_DSPConnection_GetMixMatrix
+00017c50	    20	FMOD_DSPConnection_GetType	FMOD_DSPConnection_GetType
+00017c64	    20	FMOD_DSPConnection_SetUserData	FMOD_DSPConnection_SetUserData
+00017c78	    20	FMOD_DSPConnection_GetUserData	FMOD_DSPConnection_GetUserData
+00017c8c	    20	FMOD_Geometry_Release	FMOD_Geometry_Release
+00017ca0	    40	FMOD_Geometry_AddPolygon	FMOD_Geometry_AddPolygon
+00017cc8	    20	FMOD_Geometry_GetNumPolygons	FMOD_Geometry_GetNumPolygons
+00017cdc	    20	FMOD_Geometry_GetMaxPolygons	FMOD_Geometry_GetMaxPolygons
+00017cf0	    20	FMOD_Geometry_GetPolygonNumVertices	FMOD_Geometry_GetPolygonNumVertices
+00017d04	    20	FMOD_Geometry_SetPolygonVertex	FMOD_Geometry_SetPolygonVertex
+00017d18	    20	FMOD_Geometry_GetPolygonVertex	FMOD_Geometry_GetPolygonVertex
+00017d2c	    36	FMOD_Geometry_SetPolygonAttributes	FMOD_Geometry_SetPolygonAttributes
+00017d50	    68	FMOD_Geometry_GetPolygonAttributes	FMOD_Geometry_GetPolygonAttributes
+00017d94	    28	FMOD_Geometry_SetActive	FMOD_Geometry_SetActive
+00017db0	    64	FMOD_Geometry_GetActive	FMOD_Geometry_GetActive
+00017df0	    20	FMOD_Geometry_SetRotation	FMOD_Geometry_SetRotation
+00017e04	    20	FMOD_Geometry_GetRotation	FMOD_Geometry_GetRotation
+00017e18	    20	FMOD_Geometry_SetPosition	FMOD_Geometry_SetPosition
+00017e2c	    20	FMOD_Geometry_GetPosition	FMOD_Geometry_GetPosition
+00017e40	    20	FMOD_Geometry_SetScale	FMOD_Geometry_SetScale
+00017e54	    20	FMOD_Geometry_GetScale	FMOD_Geometry_GetScale
+00017e68	    20	FMOD_Geometry_Save	FMOD_Geometry_Save
+00017e7c	    20	FMOD_Geometry_SetUserData	FMOD_Geometry_SetUserData
+00017e90	    20	FMOD_Geometry_GetUserData	FMOD_Geometry_GetUserData
+00017ea4	    20	FMOD_Reverb3D_Release	FMOD_Reverb3D_Release
+00017eb8	    20	FMOD_Reverb3D_Set3DAttributes	FMOD_Reverb3D_Set3DAttributes
+00017ecc	    20	FMOD_Reverb3D_Get3DAttributes	FMOD_Reverb3D_Get3DAttributes
+00017ee0	    20	FMOD_Reverb3D_SetProperties	FMOD_Reverb3D_SetProperties
+00017ef4	    20	FMOD_Reverb3D_GetProperties	FMOD_Reverb3D_GetProperties
+00017f08	    28	FMOD_Reverb3D_SetActive	FMOD_Reverb3D_SetActive
+00017f24	    64	FMOD_Reverb3D_GetActive	FMOD_Reverb3D_GetActive
+00017f64	    20	FMOD_Reverb3D_SetUserData	FMOD_Reverb3D_SetUserData
+00017f78	    20	FMOD_Reverb3D_GetUserData	FMOD_Reverb3D_GetUserData
+00017fe0	   156	_ZN4FMOD11AsyncThread11addCallbackEPF11FMOD_RESULTiE	FMOD::AsyncThread::addCallback(FMOD_RESULT (*)(int))
+0001807c	   160	_ZN4FMOD11AsyncThread14removeCallbackEPF11FMOD_RESULTiE	FMOD::AsyncThread::removeCallback(FMOD_RESULT (*)(int))
+00018320	    12	_ZN4FMOD11AsyncThread12wakeupThreadEv	FMOD::AsyncThread::wakeupThread()
+000187d8	   172	_ZN4FMOD11AsyncThread14getAsyncThreadEPNS_7SystemIEiPPS0_	FMOD::AsyncThread::getAsyncThread(FMOD::SystemI*, int, FMOD::AsyncThread**)
+00023ac0	   288	_ZN4FMOD8ChannelI8validateEPNS_7ChannelEPPS0_PNS_15SystemLockScopeE	FMOD::ChannelI::validate(FMOD::Channel*, FMOD::ChannelI**, FMOD::SystemLockScope*)
+00029c00	    12	_ZN4FMOD9GeometryI11setUserDataEPv	FMOD::GeometryI::setUserData(void*)
+00029c0c	    24	_ZN4FMOD9GeometryI11getUserDataEPPv	FMOD::GeometryI::getUserData(void**)
+00029e54	    24	_ZN4FMOD10getGlobalsEPPNS_6GlobalE	FMOD::getGlobals(FMOD::Global**)
+0003514c	    12	_ZN4FMOD6SoundI19setUserDataInternalEPv	FMOD::SoundI::setUserDataInternal(void*)
+00035158	    24	_ZN4FMOD6SoundI19getUserDataInternalEPPv	FMOD::SoundI::getUserDataInternal(void**)
+00036404	   176	_ZN4FMOD7SystemI8validateEPNS_6SystemEPPS0_PNS_15SystemLockScopeE	FMOD::SystemI::validate(FMOD::System*, FMOD::SystemI**, FMOD::SystemLockScope*)
+0003e218	     4	FMOD5_Memory_Initialize	FMOD5_Memory_Initialize
+0003e21c	     4	FMOD5_Memory_GetStats	FMOD5_Memory_GetStats
+0003e220	     4	FMOD5_Debug_Initialize	FMOD5_Debug_Initialize
+0003e224	     4	FMOD5_File_SetDiskBusy	FMOD5_File_SetDiskBusy
+0003e228	     4	FMOD5_File_GetDiskBusy	FMOD5_File_GetDiskBusy
+0003e22c	     4	FMOD5_System_Create	FMOD5_System_Create
+0003e230	     4	FMOD5_System_Release	FMOD5_System_Release
+0003e234	     4	FMOD5_System_SetOutput	FMOD5_System_SetOutput
+0003e238	     4	FMOD5_System_GetOutput	FMOD5_System_GetOutput
+0003e23c	     4	FMOD5_System_GetNumDrivers	FMOD5_System_GetNumDrivers
+0003e240	    12	FMOD5_System_GetDriverInfo	FMOD5_System_GetDriverInfo
+0003e24c	     4	FMOD5_System_SetDriver	FMOD5_System_SetDriver
+0003e250	     4	FMOD5_System_GetDriver	FMOD5_System_GetDriver
+0003e254	     4	FMOD5_System_SetSoftwareChannels	FMOD5_System_SetSoftwareChannels
+0003e258	     4	FMOD5_System_GetSoftwareChannels	FMOD5_System_GetSoftwareChannels
+0003e25c	     4	FMOD5_System_SetSoftwareFormat	FMOD5_System_SetSoftwareFormat
+0003e260	     4	FMOD5_System_GetSoftwareFormat	FMOD5_System_GetSoftwareFormat
+0003e264	     4	FMOD5_System_SetDSPBufferSize	FMOD5_System_SetDSPBufferSize
+0003e268	     4	FMOD5_System_GetDSPBufferSize	FMOD5_System_GetDSPBufferSize
+0003e26c	    12	FMOD5_System_SetFileSystem	FMOD5_System_SetFileSystem
+0003e278	     4	FMOD5_System_AttachFileSystem	FMOD5_System_AttachFileSystem
+0003e27c	     4	FMOD5_System_SetAdvancedSettings	FMOD5_System_SetAdvancedSettings
+0003e280	     4	FMOD5_System_GetAdvancedSettings	FMOD5_System_GetAdvancedSettings
+0003e284	     4	FMOD5_System_SetCallback	FMOD5_System_SetCallback
+0003e288	     4	FMOD5_System_SetPluginPath	FMOD5_System_SetPluginPath
+0003e28c	     4	FMOD5_System_LoadPlugin	FMOD5_System_LoadPlugin
+0003e290	     4	FMOD5_System_UnloadPlugin	FMOD5_System_UnloadPlugin
+0003e294	     4	FMOD5_System_GetNumPlugins	FMOD5_System_GetNumPlugins
+0003e298	     4	FMOD5_System_GetPluginHandle	FMOD5_System_GetPluginHandle
+0003e29c	     4	FMOD5_System_GetPluginInfo	FMOD5_System_GetPluginInfo
+0003e2a0	     4	FMOD5_System_SetOutputByPlugin	FMOD5_System_SetOutputByPlugin
+0003e2a4	     4	FMOD5_System_GetOutputByPlugin	FMOD5_System_GetOutputByPlugin
+0003e2a8	     4	FMOD5_System_CreateDSPByPlugin	FMOD5_System_CreateDSPByPlugin
+0003e2ac	     4	FMOD5_System_GetDSPInfoByPlugin	FMOD5_System_GetDSPInfoByPlugin
+0003e2b0	     4	FMOD5_System_RegisterCodec	FMOD5_System_RegisterCodec
+0003e2b4	     4	FMOD5_System_RegisterDSP	FMOD5_System_RegisterDSP
+0003e2b8	     4	FMOD5_System_RegisterOutput	FMOD5_System_RegisterOutput
+0003e2bc	     4	FMOD5_System_Init	FMOD5_System_Init
+0003e2c0	     4	FMOD5_System_Close	FMOD5_System_Close
+0003e2c4	     4	FMOD5_System_Update	FMOD5_System_Update
+0003e2c8	     4	FMOD5_System_SetSpeakerPosition	FMOD5_System_SetSpeakerPosition
+0003e2cc	     4	FMOD5_System_GetSpeakerPosition	FMOD5_System_GetSpeakerPosition
+0003e2d0	     4	FMOD5_System_SetStreamBufferSize	FMOD5_System_SetStreamBufferSize
+0003e2d4	     4	FMOD5_System_GetStreamBufferSize	FMOD5_System_GetStreamBufferSize
+0003e2d8	     4	FMOD5_System_Set3DSettings	FMOD5_System_Set3DSettings
+0003e2dc	     4	FMOD5_System_Get3DSettings	FMOD5_System_Get3DSettings
+0003e2e0	     4	FMOD5_System_Set3DNumListeners	FMOD5_System_Set3DNumListeners
+0003e2e4	     4	FMOD5_System_Get3DNumListeners	FMOD5_System_Get3DNumListeners
+0003e2e8	     4	FMOD5_System_Set3DListenerAttributes	FMOD5_System_Set3DListenerAttributes
+0003e2ec	     4	FMOD5_System_Get3DListenerAttributes	FMOD5_System_Get3DListenerAttributes
+0003e2f0	     4	FMOD5_System_Set3DRolloffCallback	FMOD5_System_Set3DRolloffCallback
+0003e2f4	     4	FMOD5_System_MixerSuspend	FMOD5_System_MixerSuspend
+0003e2f8	     4	FMOD5_System_MixerResume	FMOD5_System_MixerResume
+0003e2fc	     4	FMOD5_System_GetDefaultMixMatrix	FMOD5_System_GetDefaultMixMatrix
+0003e300	     4	FMOD5_System_GetSpeakerModeChannels	FMOD5_System_GetSpeakerModeChannels
+0003e304	     4	FMOD5_System_GetVersion	FMOD5_System_GetVersion
+0003e308	     4	FMOD5_System_GetOutputHandle	FMOD5_System_GetOutputHandle
+0003e30c	     4	FMOD5_System_GetChannelsPlaying	FMOD5_System_GetChannelsPlaying
+0003e310	     4	FMOD5_System_GetCPUUsage	FMOD5_System_GetCPUUsage
+0003e314	     4	FMOD5_System_GetSoundRAM	FMOD5_System_GetSoundRAM
+0003e318	     4	FMOD5_System_CreateSound	FMOD5_System_CreateSound
+0003e31c	     4	FMOD5_System_CreateStream	FMOD5_System_CreateStream
+0003e320	     4	FMOD5_System_CreateDSP	FMOD5_System_CreateDSP
+0003e324	     4	FMOD5_System_CreateDSPByType	FMOD5_System_CreateDSPByType
+0003e328	     4	FMOD5_System_CreateChannelGroup	FMOD5_System_CreateChannelGroup
+0003e32c	     4	FMOD5_System_CreateSoundGroup	FMOD5_System_CreateSoundGroup
+0003e330	     4	FMOD5_System_CreateReverb3D	FMOD5_System_CreateReverb3D
+0003e334	     4	FMOD5_System_PlaySound	FMOD5_System_PlaySound
+0003e338	     4	FMOD5_System_PlayDSP	FMOD5_System_PlayDSP
+0003e33c	     4	FMOD5_System_GetChannel	FMOD5_System_GetChannel
+0003e340	     4	FMOD5_System_GetMasterChannelGroup	FMOD5_System_GetMasterChannelGroup
+0003e344	     4	FMOD5_System_GetMasterSoundGroup	FMOD5_System_GetMasterSoundGroup
+0003e348	     4	FMOD5_System_AttachChannelGroupToPort	FMOD5_System_AttachChannelGroupToPort
+0003e34c	     4	FMOD5_System_DetachChannelGroupFromPort	FMOD5_System_DetachChannelGroupFromPort
+0003e350	     4	FMOD5_System_SetReverbProperties	FMOD5_System_SetReverbProperties
+0003e354	     4	FMOD5_System_GetReverbProperties	FMOD5_System_GetReverbProperties
+0003e358	     4	FMOD5_System_LockDSP	FMOD5_System_LockDSP
+0003e35c	     4	FMOD5_System_UnlockDSP	FMOD5_System_UnlockDSP
+0003e360	     4	FMOD5_System_GetRecordNumDrivers	FMOD5_System_GetRecordNumDrivers
+0003e364	    12	FMOD5_System_GetRecordDriverInfo	FMOD5_System_GetRecordDriverInfo
+0003e370	     4	FMOD5_System_GetRecordPosition	FMOD5_System_GetRecordPosition
+0003e374	     4	FMOD5_System_RecordStart	FMOD5_System_RecordStart
+0003e378	     4	FMOD5_System_RecordStop	FMOD5_System_RecordStop
+0003e37c	     4	FMOD5_System_IsRecording	FMOD5_System_IsRecording
+0003e380	     4	FMOD5_System_CreateGeometry	FMOD5_System_CreateGeometry
+0003e384	     4	FMOD5_System_SetGeometrySettings	FMOD5_System_SetGeometrySettings
+0003e388	     4	FMOD5_System_GetGeometrySettings	FMOD5_System_GetGeometrySettings
+0003e38c	     4	FMOD5_System_LoadGeometry	FMOD5_System_LoadGeometry
+0003e390	     4	FMOD5_System_GetGeometryOcclusion	FMOD5_System_GetGeometryOcclusion
+0003e394	     4	FMOD5_System_SetNetworkProxy	FMOD5_System_SetNetworkProxy
+0003e398	     4	FMOD5_System_GetNetworkProxy	FMOD5_System_GetNetworkProxy
+0003e39c	     4	FMOD5_System_SetNetworkTimeout	FMOD5_System_SetNetworkTimeout
+0003e3a0	     4	FMOD5_System_GetNetworkTimeout	FMOD5_System_GetNetworkTimeout
+0003e3a4	     4	FMOD5_System_SetUserData	FMOD5_System_SetUserData
+0003e3a8	     4	FMOD5_System_GetUserData	FMOD5_System_GetUserData
+0003e3ac	     4	FMOD5_Sound_Release	FMOD5_Sound_Release
+0003e3b0	     4	FMOD5_Sound_GetSystemObject	FMOD5_Sound_GetSystemObject
+0003e3b4	    12	FMOD5_Sound_Lock	FMOD5_Sound_Lock
+0003e3c0	     4	FMOD5_Sound_Unlock	FMOD5_Sound_Unlock
+0003e3c4	     4	FMOD5_Sound_SetDefaults	FMOD5_Sound_SetDefaults
+0003e3c8	     4	FMOD5_Sound_GetDefaults	FMOD5_Sound_GetDefaults
+0003e3cc	     4	FMOD5_Sound_Set3DMinMaxDistance	FMOD5_Sound_Set3DMinMaxDistance
+0003e3d0	     4	FMOD5_Sound_Get3DMinMaxDistance	FMOD5_Sound_Get3DMinMaxDistance
+0003e3d4	     4	FMOD5_Sound_Set3DConeSettings	FMOD5_Sound_Set3DConeSettings
+0003e3d8	     4	FMOD5_Sound_Get3DConeSettings	FMOD5_Sound_Get3DConeSettings
+0003e3dc	     4	FMOD5_Sound_Set3DCustomRolloff	FMOD5_Sound_Set3DCustomRolloff
+0003e3e0	     4	FMOD5_Sound_Get3DCustomRolloff	FMOD5_Sound_Get3DCustomRolloff
+0003e3e4	     4	FMOD5_Sound_SetSubSound	FMOD5_Sound_SetSubSound
+0003e3e8	     4	FMOD5_Sound_GetSubSound	FMOD5_Sound_GetSubSound
+0003e3ec	     4	FMOD5_Sound_GetSubSoundParent	FMOD5_Sound_GetSubSoundParent
+0003e3f0	     4	FMOD5_Sound_GetName	FMOD5_Sound_GetName
+0003e3f4	     4	FMOD5_Sound_GetLength	FMOD5_Sound_GetLength
+0003e3f8	     4	FMOD5_Sound_GetFormat	FMOD5_Sound_GetFormat
+0003e3fc	     4	FMOD5_Sound_GetNumSubSounds	FMOD5_Sound_GetNumSubSounds
+0003e400	     4	FMOD5_Sound_GetNumTags	FMOD5_Sound_GetNumTags
+0003e404	     4	FMOD5_Sound_GetTag	FMOD5_Sound_GetTag
+0003e408	     4	FMOD5_Sound_GetOpenState	FMOD5_Sound_GetOpenState
+0003e40c	     4	FMOD5_Sound_ReadData	FMOD5_Sound_ReadData
+0003e410	     4	FMOD5_Sound_SeekData	FMOD5_Sound_SeekData
+0003e414	     4	FMOD5_Sound_SetSoundGroup	FMOD5_Sound_SetSoundGroup
+0003e418	     4	FMOD5_Sound_GetSoundGroup	FMOD5_Sound_GetSoundGroup
+0003e41c	     4	FMOD5_Sound_GetNumSyncPoints	FMOD5_Sound_GetNumSyncPoints
+0003e420	     4	FMOD5_Sound_GetSyncPoint	FMOD5_Sound_GetSyncPoint
+0003e424	     4	FMOD5_Sound_GetSyncPointInfo	FMOD5_Sound_GetSyncPointInfo
+0003e428	     4	FMOD5_Sound_AddSyncPoint	FMOD5_Sound_AddSyncPoint
+0003e42c	     4	FMOD5_Sound_DeleteSyncPoint	FMOD5_Sound_DeleteSyncPoint
+0003e430	     4	FMOD5_Sound_SetMode	FMOD5_Sound_SetMode
+0003e434	     4	FMOD5_Sound_GetMode	FMOD5_Sound_GetMode
+0003e438	     4	FMOD5_Sound_SetLoopCount	FMOD5_Sound_SetLoopCount
+0003e43c	     4	FMOD5_Sound_GetLoopCount	FMOD5_Sound_GetLoopCount
+0003e440	     4	FMOD5_Sound_SetLoopPoints	FMOD5_Sound_SetLoopPoints
+0003e444	     4	FMOD5_Sound_GetLoopPoints	FMOD5_Sound_GetLoopPoints
+0003e448	     4	FMOD5_Sound_GetMusicNumChannels	FMOD5_Sound_GetMusicNumChannels
+0003e44c	     4	FMOD5_Sound_SetMusicChannelVolume	FMOD5_Sound_SetMusicChannelVolume
+0003e450	     4	FMOD5_Sound_GetMusicChannelVolume	FMOD5_Sound_GetMusicChannelVolume
+0003e454	     4	FMOD5_Sound_SetMusicSpeed	FMOD5_Sound_SetMusicSpeed
+0003e458	     4	FMOD5_Sound_GetMusicSpeed	FMOD5_Sound_GetMusicSpeed
+0003e45c	     4	FMOD5_Sound_SetUserData	FMOD5_Sound_SetUserData
+0003e460	     4	FMOD5_Sound_GetUserData	FMOD5_Sound_GetUserData
+0003e464	     4	FMOD5_Channel_GetSystemObject	FMOD5_Channel_GetSystemObject
+0003e468	     4	FMOD5_Channel_Stop	FMOD5_Channel_Stop
+0003e46c	     4	FMOD5_Channel_SetPaused	FMOD5_Channel_SetPaused
+0003e470	     4	FMOD5_Channel_GetPaused	FMOD5_Channel_GetPaused
+0003e474	     4	FMOD5_Channel_SetVolume	FMOD5_Channel_SetVolume
+0003e478	     4	FMOD5_Channel_GetVolume	FMOD5_Channel_GetVolume
+0003e47c	     4	FMOD5_Channel_SetVolumeRamp	FMOD5_Channel_SetVolumeRamp
+0003e480	     4	FMOD5_Channel_GetVolumeRamp	FMOD5_Channel_GetVolumeRamp
+0003e484	     4	FMOD5_Channel_GetAudibility	FMOD5_Channel_GetAudibility
+0003e488	     4	FMOD5_Channel_SetPitch	FMOD5_Channel_SetPitch
+0003e48c	     4	FMOD5_Channel_GetPitch	FMOD5_Channel_GetPitch
+0003e490	     4	FMOD5_Channel_SetMute	FMOD5_Channel_SetMute
+0003e494	     4	FMOD5_Channel_GetMute	FMOD5_Channel_GetMute
+0003e498	     4	FMOD5_Channel_SetReverbProperties	FMOD5_Channel_SetReverbProperties
+0003e49c	     4	FMOD5_Channel_GetReverbProperties	FMOD5_Channel_GetReverbProperties
+0003e4a0	     4	FMOD5_Channel_SetLowPassGain	FMOD5_Channel_SetLowPassGain
+0003e4a4	     4	FMOD5_Channel_GetLowPassGain	FMOD5_Channel_GetLowPassGain
+0003e4a8	     4	FMOD5_Channel_SetMode	FMOD5_Channel_SetMode
+0003e4ac	     4	FMOD5_Channel_GetMode	FMOD5_Channel_GetMode
+0003e4b0	     4	FMOD5_Channel_SetCallback	FMOD5_Channel_SetCallback
+0003e4b4	     4	FMOD5_Channel_IsPlaying	FMOD5_Channel_IsPlaying
+0003e4b8	     4	FMOD5_Channel_SetPan	FMOD5_Channel_SetPan
+0003e4bc	    12	FMOD5_Channel_SetMixLevelsOutput	FMOD5_Channel_SetMixLevelsOutput
+0003e4c8	     4	FMOD5_Channel_SetMixLevelsInput	FMOD5_Channel_SetMixLevelsInput
+0003e4cc	     4	FMOD5_Channel_SetMixMatrix	FMOD5_Channel_SetMixMatrix
+0003e4d0	     4	FMOD5_Channel_GetMixMatrix	FMOD5_Channel_GetMixMatrix
+0003e4d4	     4	FMOD5_Channel_GetDSPClock	FMOD5_Channel_GetDSPClock
+0003e4d8	     4	FMOD5_Channel_SetDelay	FMOD5_Channel_SetDelay
+0003e4dc	     4	FMOD5_Channel_GetDelay	FMOD5_Channel_GetDelay
+0003e4e0	     4	FMOD5_Channel_AddFadePoint	FMOD5_Channel_AddFadePoint
+0003e4e4	     4	FMOD5_Channel_SetFadePointRamp	FMOD5_Channel_SetFadePointRamp
+0003e4e8	     4	FMOD5_Channel_RemoveFadePoints	FMOD5_Channel_RemoveFadePoints
+0003e4ec	     4	FMOD5_Channel_GetFadePoints	FMOD5_Channel_GetFadePoints
+0003e4f0	     4	FMOD5_Channel_GetDSP	FMOD5_Channel_GetDSP
+0003e4f4	     4	FMOD5_Channel_AddDSP	FMOD5_Channel_AddDSP
+0003e4f8	     4	FMOD5_Channel_RemoveDSP	FMOD5_Channel_RemoveDSP
+0003e4fc	     4	FMOD5_Channel_GetNumDSPs	FMOD5_Channel_GetNumDSPs
+0003e500	     4	FMOD5_Channel_SetDSPIndex	FMOD5_Channel_SetDSPIndex
+0003e504	     4	FMOD5_Channel_GetDSPIndex	FMOD5_Channel_GetDSPIndex
+0003e508	     4	FMOD5_Channel_OverridePanDSP	FMOD5_Channel_OverridePanDSP
+0003e50c	     4	FMOD5_Channel_Set3DAttributes	FMOD5_Channel_Set3DAttributes
+0003e510	     4	FMOD5_Channel_Get3DAttributes	FMOD5_Channel_Get3DAttributes
+0003e514	     4	FMOD5_Channel_Set3DMinMaxDistance	FMOD5_Channel_Set3DMinMaxDistance
+0003e518	     4	FMOD5_Channel_Get3DMinMaxDistance	FMOD5_Channel_Get3DMinMaxDistance
+0003e51c	     4	FMOD5_Channel_Set3DConeSettings	FMOD5_Channel_Set3DConeSettings
+0003e520	     4	FMOD5_Channel_Get3DConeSettings	FMOD5_Channel_Get3DConeSettings
+0003e524	     4	FMOD5_Channel_Set3DConeOrientation	FMOD5_Channel_Set3DConeOrientation
+0003e528	     4	FMOD5_Channel_Get3DConeOrientation	FMOD5_Channel_Get3DConeOrientation
+0003e52c	     4	FMOD5_Channel_Set3DCustomRolloff	FMOD5_Channel_Set3DCustomRolloff
+0003e530	     4	FMOD5_Channel_Get3DCustomRolloff	FMOD5_Channel_Get3DCustomRolloff
+0003e534	     4	FMOD5_Channel_Set3DOcclusion	FMOD5_Channel_Set3DOcclusion
+0003e538	     4	FMOD5_Channel_Get3DOcclusion	FMOD5_Channel_Get3DOcclusion
+0003e53c	     4	FMOD5_Channel_Set3DSpread	FMOD5_Channel_Set3DSpread
+0003e540	     4	FMOD5_Channel_Get3DSpread	FMOD5_Channel_Get3DSpread
+0003e544	     4	FMOD5_Channel_Set3DLevel	FMOD5_Channel_Set3DLevel
+0003e548	     4	FMOD5_Channel_Get3DLevel	FMOD5_Channel_Get3DLevel
+0003e54c	     4	FMOD5_Channel_Set3DDopplerLevel	FMOD5_Channel_Set3DDopplerLevel
+0003e550	     4	FMOD5_Channel_Get3DDopplerLevel	FMOD5_Channel_Get3DDopplerLevel
+0003e554	     4	FMOD5_Channel_Set3DDistanceFilter	FMOD5_Channel_Set3DDistanceFilter
+0003e558	     4	FMOD5_Channel_Get3DDistanceFilter	FMOD5_Channel_Get3DDistanceFilter
+0003e55c	     4	FMOD5_Channel_SetUserData	FMOD5_Channel_SetUserData
+0003e560	     4	FMOD5_Channel_GetUserData	FMOD5_Channel_GetUserData
+0003e564	     4	FMOD5_Channel_SetFrequency	FMOD5_Channel_SetFrequency
+0003e568	     4	FMOD5_Channel_GetFrequency	FMOD5_Channel_GetFrequency
+0003e56c	     4	FMOD5_Channel_SetPriority	FMOD5_Channel_SetPriority
+0003e570	     4	FMOD5_Channel_GetPriority	FMOD5_Channel_GetPriority
+0003e574	     4	FMOD5_Channel_SetPosition	FMOD5_Channel_SetPosition
+0003e578	     4	FMOD5_Channel_GetPosition	FMOD5_Channel_GetPosition
+0003e57c	     4	FMOD5_Channel_SetChannelGroup	FMOD5_Channel_SetChannelGroup
+0003e580	     4	FMOD5_Channel_GetChannelGroup	FMOD5_Channel_GetChannelGroup
+0003e584	     4	FMOD5_Channel_SetLoopCount	FMOD5_Channel_SetLoopCount
+0003e588	     4	FMOD5_Channel_GetLoopCount	FMOD5_Channel_GetLoopCount
+0003e58c	     4	FMOD5_Channel_SetLoopPoints	FMOD5_Channel_SetLoopPoints
+0003e590	     4	FMOD5_Channel_GetLoopPoints	FMOD5_Channel_GetLoopPoints
+0003e594	     4	FMOD5_Channel_IsVirtual	FMOD5_Channel_IsVirtual
+0003e598	     4	FMOD5_Channel_GetCurrentSound	FMOD5_Channel_GetCurrentSound
+0003e59c	     4	FMOD5_Channel_GetIndex	FMOD5_Channel_GetIndex
+0003e5a0	     4	FMOD5_ChannelGroup_GetSystemObject	FMOD5_ChannelGroup_GetSystemObject
+0003e5a4	     4	FMOD5_ChannelGroup_Stop	FMOD5_ChannelGroup_Stop
+0003e5a8	     4	FMOD5_ChannelGroup_SetPaused	FMOD5_ChannelGroup_SetPaused
+0003e5ac	     4	FMOD5_ChannelGroup_GetPaused	FMOD5_ChannelGroup_GetPaused
+0003e5b0	     4	FMOD5_ChannelGroup_SetVolume	FMOD5_ChannelGroup_SetVolume
+0003e5b4	     4	FMOD5_ChannelGroup_GetVolume	FMOD5_ChannelGroup_GetVolume
+0003e5b8	     4	FMOD5_ChannelGroup_SetVolumeRamp	FMOD5_ChannelGroup_SetVolumeRamp
+0003e5bc	     4	FMOD5_ChannelGroup_GetVolumeRamp	FMOD5_ChannelGroup_GetVolumeRamp
+0003e5c0	     4	FMOD5_ChannelGroup_GetAudibility	FMOD5_ChannelGroup_GetAudibility
+0003e5c4	     4	FMOD5_ChannelGroup_SetPitch	FMOD5_ChannelGroup_SetPitch
+0003e5c8	     4	FMOD5_ChannelGroup_GetPitch	FMOD5_ChannelGroup_GetPitch
+0003e5cc	     4	FMOD5_ChannelGroup_SetMute	FMOD5_ChannelGroup_SetMute
+0003e5d0	     4	FMOD5_ChannelGroup_GetMute	FMOD5_ChannelGroup_GetMute
+0003e5d4	     4	FMOD5_ChannelGroup_SetReverbProperties	FMOD5_ChannelGroup_SetReverbProperties
+0003e5d8	     4	FMOD5_ChannelGroup_GetReverbProperties	FMOD5_ChannelGroup_GetReverbProperties
+0003e5dc	     4	FMOD5_ChannelGroup_SetLowPassGain	FMOD5_ChannelGroup_SetLowPassGain
+0003e5e0	     4	FMOD5_ChannelGroup_GetLowPassGain	FMOD5_ChannelGroup_GetLowPassGain
+0003e5e4	     4	FMOD5_ChannelGroup_SetMode	FMOD5_ChannelGroup_SetMode
+0003e5e8	     4	FMOD5_ChannelGroup_GetMode	FMOD5_ChannelGroup_GetMode
+0003e5ec	     4	FMOD5_ChannelGroup_SetCallback	FMOD5_ChannelGroup_SetCallback
+0003e5f0	     4	FMOD5_ChannelGroup_IsPlaying	FMOD5_ChannelGroup_IsPlaying
+0003e5f4	     4	FMOD5_ChannelGroup_SetPan	FMOD5_ChannelGroup_SetPan
+0003e5f8	    12	FMOD5_ChannelGroup_SetMixLevelsOutput	FMOD5_ChannelGroup_SetMixLevelsOutput
+0003e604	     4	FMOD5_ChannelGroup_SetMixLevelsInput	FMOD5_ChannelGroup_SetMixLevelsInput
+0003e608	     4	FMOD5_ChannelGroup_SetMixMatrix	FMOD5_ChannelGroup_SetMixMatrix
+0003e60c	     4	FMOD5_ChannelGroup_GetMixMatrix	FMOD5_ChannelGroup_GetMixMatrix
+0003e610	     4	FMOD5_ChannelGroup_GetDSPClock	FMOD5_ChannelGroup_GetDSPClock
+0003e614	     4	FMOD5_ChannelGroup_SetDelay	FMOD5_ChannelGroup_SetDelay
+0003e618	     4	FMOD5_ChannelGroup_GetDelay	FMOD5_ChannelGroup_GetDelay
+0003e61c	     4	FMOD5_ChannelGroup_AddFadePoint	FMOD5_ChannelGroup_AddFadePoint
+0003e620	     4	FMOD5_ChannelGroup_SetFadePointRamp	FMOD5_ChannelGroup_SetFadePointRamp
+0003e624	     4	FMOD5_ChannelGroup_RemoveFadePoints	FMOD5_ChannelGroup_RemoveFadePoints
+0003e628	     4	FMOD5_ChannelGroup_GetFadePoints	FMOD5_ChannelGroup_GetFadePoints
+0003e62c	     4	FMOD5_ChannelGroup_GetDSP	FMOD5_ChannelGroup_GetDSP
+0003e630	     4	FMOD5_ChannelGroup_AddDSP	FMOD5_ChannelGroup_AddDSP
+0003e634	     4	FMOD5_ChannelGroup_RemoveDSP	FMOD5_ChannelGroup_RemoveDSP
+0003e638	     4	FMOD5_ChannelGroup_GetNumDSPs	FMOD5_ChannelGroup_GetNumDSPs
+0003e63c	     4	FMOD5_ChannelGroup_SetDSPIndex	FMOD5_ChannelGroup_SetDSPIndex
+0003e640	     4	FMOD5_ChannelGroup_GetDSPIndex	FMOD5_ChannelGroup_GetDSPIndex
+0003e644	     4	FMOD5_ChannelGroup_OverridePanDSP	FMOD5_ChannelGroup_OverridePanDSP
+0003e648	     4	FMOD5_ChannelGroup_Set3DAttributes	FMOD5_ChannelGroup_Set3DAttributes
+0003e64c	     4	FMOD5_ChannelGroup_Get3DAttributes	FMOD5_ChannelGroup_Get3DAttributes
+0003e650	     4	FMOD5_ChannelGroup_Set3DMinMaxDistance	FMOD5_ChannelGroup_Set3DMinMaxDistance
+0003e654	     4	FMOD5_ChannelGroup_Get3DMinMaxDistance	FMOD5_ChannelGroup_Get3DMinMaxDistance
+0003e658	     4	FMOD5_ChannelGroup_Set3DConeSettings	FMOD5_ChannelGroup_Set3DConeSettings
+0003e65c	     4	FMOD5_ChannelGroup_Get3DConeSettings	FMOD5_ChannelGroup_Get3DConeSettings
+0003e660	     4	FMOD5_ChannelGroup_Set3DConeOrientation	FMOD5_ChannelGroup_Set3DConeOrientation
+0003e664	     4	FMOD5_ChannelGroup_Get3DConeOrientation	FMOD5_ChannelGroup_Get3DConeOrientation
+0003e668	     4	FMOD5_ChannelGroup_Set3DCustomRolloff	FMOD5_ChannelGroup_Set3DCustomRolloff
+0003e66c	     4	FMOD5_ChannelGroup_Get3DCustomRolloff	FMOD5_ChannelGroup_Get3DCustomRolloff
+0003e670	     4	FMOD5_ChannelGroup_Set3DOcclusion	FMOD5_ChannelGroup_Set3DOcclusion
+0003e674	     4	FMOD5_ChannelGroup_Get3DOcclusion	FMOD5_ChannelGroup_Get3DOcclusion
+0003e678	     4	FMOD5_ChannelGroup_Set3DSpread	FMOD5_ChannelGroup_Set3DSpread
+0003e67c	     4	FMOD5_ChannelGroup_Get3DSpread	FMOD5_ChannelGroup_Get3DSpread
+0003e680	     4	FMOD5_ChannelGroup_Set3DLevel	FMOD5_ChannelGroup_Set3DLevel
+0003e684	     4	FMOD5_ChannelGroup_Get3DLevel	FMOD5_ChannelGroup_Get3DLevel
+0003e688	     4	FMOD5_ChannelGroup_Set3DDopplerLevel	FMOD5_ChannelGroup_Set3DDopplerLevel
+0003e68c	     4	FMOD5_ChannelGroup_Get3DDopplerLevel	FMOD5_ChannelGroup_Get3DDopplerLevel
+0003e690	     4	FMOD5_ChannelGroup_Set3DDistanceFilter	FMOD5_ChannelGroup_Set3DDistanceFilter
+0003e694	     4	FMOD5_ChannelGroup_Get3DDistanceFilter	FMOD5_ChannelGroup_Get3DDistanceFilter
+0003e698	     4	FMOD5_ChannelGroup_SetUserData	FMOD5_ChannelGroup_SetUserData
+0003e69c	     4	FMOD5_ChannelGroup_GetUserData	FMOD5_ChannelGroup_GetUserData
+0003e6a0	     4	FMOD5_ChannelGroup_Release	FMOD5_ChannelGroup_Release
+0003e6a4	     4	FMOD5_ChannelGroup_AddGroup	FMOD5_ChannelGroup_AddGroup
+0003e6a8	     4	FMOD5_ChannelGroup_GetNumGroups	FMOD5_ChannelGroup_GetNumGroups
+0003e6ac	     4	FMOD5_ChannelGroup_GetGroup	FMOD5_ChannelGroup_GetGroup
+0003e6b0	     4	FMOD5_ChannelGroup_GetParentGroup	FMOD5_ChannelGroup_GetParentGroup
+0003e6b4	     4	FMOD5_ChannelGroup_GetName	FMOD5_ChannelGroup_GetName
+0003e6b8	     4	FMOD5_ChannelGroup_GetNumChannels	FMOD5_ChannelGroup_GetNumChannels
+0003e6bc	     4	FMOD5_ChannelGroup_GetChannel	FMOD5_ChannelGroup_GetChannel
+0003e6c0	     4	FMOD5_SoundGroup_Release	FMOD5_SoundGroup_Release
+0003e6c4	     4	FMOD5_SoundGroup_GetSystemObject	FMOD5_SoundGroup_GetSystemObject
+0003e6c8	     4	FMOD5_SoundGroup_SetMaxAudible	FMOD5_SoundGroup_SetMaxAudible
+0003e6cc	     4	FMOD5_SoundGroup_GetMaxAudible	FMOD5_SoundGroup_GetMaxAudible
+0003e6d0	     4	FMOD5_SoundGroup_SetMaxAudibleBehavior	FMOD5_SoundGroup_SetMaxAudibleBehavior
+0003e6d4	     4	FMOD5_SoundGroup_GetMaxAudibleBehavior	FMOD5_SoundGroup_GetMaxAudibleBehavior
+0003e6d8	     4	FMOD5_SoundGroup_SetMuteFadeSpeed	FMOD5_SoundGroup_SetMuteFadeSpeed
+0003e6dc	     4	FMOD5_SoundGroup_GetMuteFadeSpeed	FMOD5_SoundGroup_GetMuteFadeSpeed
+0003e6e0	     4	FMOD5_SoundGroup_SetVolume	FMOD5_SoundGroup_SetVolume
+0003e6e4	     4	FMOD5_SoundGroup_GetVolume	FMOD5_SoundGroup_GetVolume
+0003e6e8	     4	FMOD5_SoundGroup_Stop	FMOD5_SoundGroup_Stop
+0003e6ec	     4	FMOD5_SoundGroup_GetName	FMOD5_SoundGroup_GetName
+0003e6f0	     4	FMOD5_SoundGroup_GetNumSounds	FMOD5_SoundGroup_GetNumSounds
+0003e6f4	     4	FMOD5_SoundGroup_GetSound	FMOD5_SoundGroup_GetSound
+0003e6f8	     4	FMOD5_SoundGroup_GetNumPlaying	FMOD5_SoundGroup_GetNumPlaying
+0003e6fc	     4	FMOD5_SoundGroup_SetUserData	FMOD5_SoundGroup_SetUserData
+0003e700	     4	FMOD5_SoundGroup_GetUserData	FMOD5_SoundGroup_GetUserData
+0003e704	     4	FMOD5_DSP_Release	FMOD5_DSP_Release
+0003e708	     4	FMOD5_DSP_GetSystemObject	FMOD5_DSP_GetSystemObject
+0003e70c	     4	FMOD5_DSP_AddInput	FMOD5_DSP_AddInput
+0003e710	     4	FMOD5_DSP_DisconnectFrom	FMOD5_DSP_DisconnectFrom
+0003e714	     4	FMOD5_DSP_DisconnectAll	FMOD5_DSP_DisconnectAll
+0003e718	     4	FMOD5_DSP_GetNumInputs	FMOD5_DSP_GetNumInputs
+0003e71c	     4	FMOD5_DSP_GetNumOutputs	FMOD5_DSP_GetNumOutputs
+0003e720	     4	FMOD5_DSP_GetInput	FMOD5_DSP_GetInput
+0003e724	     4	FMOD5_DSP_GetOutput	FMOD5_DSP_GetOutput
+0003e728	     4	FMOD5_DSP_SetActive	FMOD5_DSP_SetActive
+0003e72c	     4	FMOD5_DSP_GetActive	FMOD5_DSP_GetActive
+0003e730	     4	FMOD5_DSP_SetBypass	FMOD5_DSP_SetBypass
+0003e734	     4	FMOD5_DSP_GetBypass	FMOD5_DSP_GetBypass
+0003e738	     4	FMOD5_DSP_SetWetDryMix	FMOD5_DSP_SetWetDryMix
+0003e73c	     4	FMOD5_DSP_GetWetDryMix	FMOD5_DSP_GetWetDryMix
+0003e740	     4	FMOD5_DSP_SetChannelFormat	FMOD5_DSP_SetChannelFormat
+0003e744	     4	FMOD5_DSP_GetChannelFormat	FMOD5_DSP_GetChannelFormat
+0003e748	    12	FMOD5_DSP_GetOutputChannelFormat	FMOD5_DSP_GetOutputChannelFormat
+0003e754	     4	FMOD5_DSP_Reset	FMOD5_DSP_Reset
+0003e758	     4	FMOD5_DSP_SetParameterFloat	FMOD5_DSP_SetParameterFloat
+0003e75c	     4	FMOD5_DSP_SetParameterInt	FMOD5_DSP_SetParameterInt
+0003e760	     4	FMOD5_DSP_SetParameterBool	FMOD5_DSP_SetParameterBool
+0003e764	     4	FMOD5_DSP_SetParameterData	FMOD5_DSP_SetParameterData
+0003e768	     4	FMOD5_DSP_GetParameterFloat	FMOD5_DSP_GetParameterFloat
+0003e76c	     4	FMOD5_DSP_GetParameterInt	FMOD5_DSP_GetParameterInt
+0003e770	     4	FMOD5_DSP_GetParameterBool	FMOD5_DSP_GetParameterBool
+0003e774	     4	FMOD5_DSP_GetParameterData	FMOD5_DSP_GetParameterData
+0003e778	     4	FMOD5_DSP_GetNumParameters	FMOD5_DSP_GetNumParameters
+0003e77c	     4	FMOD5_DSP_GetParameterInfo	FMOD5_DSP_GetParameterInfo
+0003e780	     4	FMOD5_DSP_GetDataParameterIndex	FMOD5_DSP_GetDataParameterIndex
+0003e784	     4	FMOD5_DSP_ShowConfigDialog	FMOD5_DSP_ShowConfigDialog
+0003e788	     4	FMOD5_DSP_GetInfo	FMOD5_DSP_GetInfo
+0003e78c	     4	FMOD5_DSP_GetType	FMOD5_DSP_GetType
+0003e790	     4	FMOD5_DSP_GetIdle	FMOD5_DSP_GetIdle
+0003e794	     4	FMOD5_DSP_SetUserData	FMOD5_DSP_SetUserData
+0003e798	     4	FMOD5_DSP_GetUserData	FMOD5_DSP_GetUserData
+0003e79c	     4	FMOD5_DSP_SetMeteringEnabled	FMOD5_DSP_SetMeteringEnabled
+0003e7a0	     4	FMOD5_DSP_GetMeteringEnabled	FMOD5_DSP_GetMeteringEnabled
+0003e7a4	     4	FMOD5_DSP_GetMeteringInfo	FMOD5_DSP_GetMeteringInfo
+0003e7a8	     4	FMOD5_DSPConnection_GetInput	FMOD5_DSPConnection_GetInput
+0003e7ac	     4	FMOD5_DSPConnection_GetOutput	FMOD5_DSPConnection_GetOutput
+0003e7b0	     4	FMOD5_DSPConnection_SetMix	FMOD5_DSPConnection_SetMix
+0003e7b4	     4	FMOD5_DSPConnection_GetMix	FMOD5_DSPConnection_GetMix
+0003e7b8	     4	FMOD5_DSPConnection_SetMixMatrix	FMOD5_DSPConnection_SetMixMatrix
+0003e7bc	     4	FMOD5_DSPConnection_GetMixMatrix	FMOD5_DSPConnection_GetMixMatrix
+0003e7c0	     4	FMOD5_DSPConnection_GetType	FMOD5_DSPConnection_GetType
+0003e7c4	     4	FMOD5_DSPConnection_SetUserData	FMOD5_DSPConnection_SetUserData
+0003e7c8	     4	FMOD5_DSPConnection_GetUserData	FMOD5_DSPConnection_GetUserData
+0003e7cc	     4	FMOD5_Geometry_Release	FMOD5_Geometry_Release
+0003e7d0	    12	FMOD5_Geometry_AddPolygon	FMOD5_Geometry_AddPolygon
+0003e7dc	     4	FMOD5_Geometry_GetNumPolygons	FMOD5_Geometry_GetNumPolygons
+0003e7e0	     4	FMOD5_Geometry_GetMaxPolygons	FMOD5_Geometry_GetMaxPolygons
+0003e7e4	     4	FMOD5_Geometry_GetPolygonNumVertices	FMOD5_Geometry_GetPolygonNumVertices
+0003e7e8	     4	FMOD5_Geometry_SetPolygonVertex	FMOD5_Geometry_SetPolygonVertex
+0003e7ec	     4	FMOD5_Geometry_GetPolygonVertex	FMOD5_Geometry_GetPolygonVertex
+0003e7f0	     4	FMOD5_Geometry_SetPolygonAttributes	FMOD5_Geometry_SetPolygonAttributes
+0003e7f4	     4	FMOD5_Geometry_GetPolygonAttributes	FMOD5_Geometry_GetPolygonAttributes
+0003e7f8	     4	FMOD5_Geometry_SetActive	FMOD5_Geometry_SetActive
+0003e7fc	     4	FMOD5_Geometry_GetActive	FMOD5_Geometry_GetActive
+0003e800	     4	FMOD5_Geometry_SetRotation	FMOD5_Geometry_SetRotation
+0003e804	     4	FMOD5_Geometry_GetRotation	FMOD5_Geometry_GetRotation
+0003e808	     4	FMOD5_Geometry_SetPosition	FMOD5_Geometry_SetPosition
+0003e80c	     4	FMOD5_Geometry_GetPosition	FMOD5_Geometry_GetPosition
+0003e810	     4	FMOD5_Geometry_SetScale	FMOD5_Geometry_SetScale
+0003e814	     4	FMOD5_Geometry_GetScale	FMOD5_Geometry_GetScale
+0003e818	     4	FMOD5_Geometry_Save	FMOD5_Geometry_Save
+0003e81c	     4	FMOD5_Geometry_SetUserData	FMOD5_Geometry_SetUserData
+0003e820	     4	FMOD5_Geometry_GetUserData	FMOD5_Geometry_GetUserData
+0003e824	     4	FMOD5_Reverb3D_Release	FMOD5_Reverb3D_Release
+0003e828	     4	FMOD5_Reverb3D_Set3DAttributes	FMOD5_Reverb3D_Set3DAttributes
+0003e82c	     4	FMOD5_Reverb3D_Get3DAttributes	FMOD5_Reverb3D_Get3DAttributes
+0003e830	     4	FMOD5_Reverb3D_SetProperties	FMOD5_Reverb3D_SetProperties
+0003e834	     4	FMOD5_Reverb3D_GetProperties	FMOD5_Reverb3D_GetProperties
+0003e838	     4	FMOD5_Reverb3D_SetActive	FMOD5_Reverb3D_SetActive
+0003e83c	     4	FMOD5_Reverb3D_GetActive	FMOD5_Reverb3D_GetActive
+0003e840	     4	FMOD5_Reverb3D_SetUserData	FMOD5_Reverb3D_SetUserData
+0003e844	     4	FMOD5_Reverb3D_GetUserData	FMOD5_Reverb3D_GetUserData
+0004dd30	   972	FMOD_FADPCM_Decode_ARM	FMOD_FADPCM_Decode_ARM
+0007bfc8	    96	_ZN4FMOD13DSPConnection8getInputEPPNS_3DSPE	FMOD::DSPConnection::getInput(FMOD::DSP**)
+0007c028	    96	_ZN4FMOD13DSPConnection9getOutputEPPNS_3DSPE	FMOD::DSPConnection::getOutput(FMOD::DSP**)
+0007c088	   108	_ZN4FMOD13DSPConnection6setMixEf	FMOD::DSPConnection::setMix(float)
+0007c0f4	    96	_ZN4FMOD13DSPConnection6getMixEPf	FMOD::DSPConnection::getMix(float*)
+0007c154	   132	_ZN4FMOD13DSPConnection12setMixMatrixEPfiii	FMOD::DSPConnection::setMixMatrix(float*, int, int, int)
+0007c1d8	   120	_ZN4FMOD13DSPConnection12getMixMatrixEPfPiS2_i	FMOD::DSPConnection::getMixMatrix(float*, int*, int*, int)
+0007c250	    96	_ZN4FMOD13DSPConnection7getTypeEP23FMOD_DSPCONNECTION_TYPE	FMOD::DSPConnection::getType(FMOD_DSPCONNECTION_TYPE*)
+0007c2b0	    96	_ZN4FMOD13DSPConnection11setUserDataEPv	FMOD::DSPConnection::setUserData(void*)
+0007c310	    96	_ZN4FMOD13DSPConnection11getUserDataEPPv	FMOD::DSPConnection::getUserData(void**)
+0007c5f0	   100	FMOD_DSP_Connection_MixMonoToStereo_Neon	FMOD_DSP_Connection_MixMonoToStereo_Neon
+0007c660	    76	FMOD_DSP_Connection_MixStereoToStereo_Neon	FMOD_DSP_Connection_MixStereoToStereo_Neon
+0007c6b0	    96	FMOD_DSP_Connection_WriteMonoToStereo_Neon	FMOD_DSP_Connection_WriteMonoToStereo_Neon
+0007c710	    72	FMOD_DSP_Connection_WriteStereoToStereo_Neon	FMOD_DSP_Connection_WriteStereoToStereo_Neon
+0007eb80	     0	FMOD_DSP_Connection_MixMonoToStereo_VFP	FMOD_DSP_Connection_MixMonoToStereo_VFP
+0007ec04	     0	FMOD_DSP_Connection_MixStereoToStereo_VFP	FMOD_DSP_Connection_MixStereoToStereo_VFP
+0007ec64	     0	FMOD_DSP_Connection_WriteMonoToStereo_VFP	FMOD_DSP_Connection_WriteMonoToStereo_VFP
+0007ece0	     0	FMOD_DSP_Connection_WriteStereoToStereo_VFP	FMOD_DSP_Connection_WriteStereoToStereo_VFP
+00099c50	   288	FMOD_Resampler_Linear_8Bit_Mono_Neon	FMOD_Resampler_Linear_8Bit_Mono_Neon
+00099d70	   204	FMOD_Resampler_Linear_8Bit_Stereo_Neon	FMOD_Resampler_Linear_8Bit_Stereo_Neon
+00099e40	   280	FMOD_Resampler_Linear_16Bit_Mono_Neon	FMOD_Resampler_Linear_16Bit_Mono_Neon
+00099f60	   192	FMOD_Resampler_Linear_16Bit_Stereo_Neon	FMOD_Resampler_Linear_16Bit_Stereo_Neon
+0009aff0	     0	FMOD_Resampler_Linear_8Bit_Mono_VFP	FMOD_Resampler_Linear_8Bit_Mono_VFP
+0009b268	     0	FMOD_Resampler_Linear_8Bit_Stereo_VFP	FMOD_Resampler_Linear_8Bit_Stereo_VFP
+0009b468	     0	FMOD_Resampler_Linear_16Bit_Mono_VFP	FMOD_Resampler_Linear_16Bit_Mono_VFP
+0009b6d8	     0	FMOD_Resampler_Linear_16Bit_Stereo_VFP	FMOD_Resampler_Linear_16Bit_Stereo_VFP
+000b02e4	   188	_ZN4FMOD7Channel11setPriorityEi	FMOD::Channel::setPriority(int)
+000b03a0	   196	_ZN4FMOD7Channel11getPriorityEPi	FMOD::Channel::getPriority(int*)
+000b0464	   244	_ZN4FMOD7Channel11setPositionEjj	FMOD::Channel::setPosition(unsigned int, unsigned int)
+000b0558	   252	_ZN4FMOD7Channel11getPositionEPjj	FMOD::Channel::getPosition(unsigned int*, unsigned int)
+000b0654	   188	_ZN4FMOD7Channel15setChannelGroupEPNS_12ChannelGroupE	FMOD::Channel::setChannelGroup(FMOD::ChannelGroup*)
+000b0710	   196	_ZN4FMOD7Channel15getChannelGroupEPPNS_12ChannelGroupE	FMOD::Channel::getChannelGroup(FMOD::ChannelGroup**)
+000b07d4	   188	_ZN4FMOD7Channel12setFrequencyEf	FMOD::Channel::setFrequency(float)
+000b0890	   200	_ZN4FMOD7Channel12getFrequencyEPf	FMOD::Channel::getFrequency(float*)
+000b0958	   204	_ZN4FMOD7Channel9isVirtualEPb	FMOD::Channel::isVirtual(bool*)
+000b0a24	   196	_ZN4FMOD7Channel15getCurrentSoundEPPNS_5SoundE	FMOD::Channel::getCurrentSound(FMOD::Sound**)
+000b0ae8	   196	_ZN4FMOD7Channel8getIndexEPi	FMOD::Channel::getIndex(int*)
+000b0bac	   188	_ZN4FMOD7Channel12setLoopCountEi	FMOD::Channel::setLoopCount(int)
+000b0c68	   196	_ZN4FMOD7Channel12getLoopCountEPi	FMOD::Channel::getLoopCount(int*)
+000b0d2c	   344	_ZN4FMOD7Channel13setLoopPointsEjjjj	FMOD::Channel::setLoopPoints(unsigned int, unsigned int, unsigned int, unsigned int)
+000b0e84	   364	_ZN4FMOD7Channel13getLoopPointsEPjjS1_j	FMOD::Channel::getLoopPoints(unsigned int*, unsigned int, unsigned int*, unsigned int)
+000b0ff0	   180	_ZN4FMOD14ChannelControl15getSystemObjectEPPNS_6SystemE	FMOD::ChannelControl::getSystemObject(FMOD::System**)
+000b10a4	   180	_ZN4FMOD14ChannelControl4stopEv	FMOD::ChannelControl::stop()
+000b1158	   196	_ZN4FMOD14ChannelControl9setPausedEb	FMOD::ChannelControl::setPaused(bool)
+000b121c	   196	_ZN4FMOD14ChannelControl9getPausedEPb	FMOD::ChannelControl::getPaused(bool*)
+000b12e0	   200	_ZN4FMOD14ChannelControl9setVolumeEf	FMOD::ChannelControl::setVolume(float)
+000b13a8	   196	_ZN4FMOD14ChannelControl9getVolumeEPf	FMOD::ChannelControl::getVolume(float*)
+000b146c	   196	_ZN4FMOD14ChannelControl13setVolumeRampEb	FMOD::ChannelControl::setVolumeRamp(bool)
+000b1530	   196	_ZN4FMOD14ChannelControl13getVolumeRampEPb	FMOD::ChannelControl::getVolumeRamp(bool*)
+000b15f4	   196	_ZN4FMOD14ChannelControl13getAudibilityEPf	FMOD::ChannelControl::getAudibility(float*)
+000b16b8	   196	_ZN4FMOD14ChannelControl8setPitchEf	FMOD::ChannelControl::setPitch(float)
+000b177c	   196	_ZN4FMOD14ChannelControl8getPitchEPf	FMOD::ChannelControl::getPitch(float*)
+000b1840	   196	_ZN4FMOD14ChannelControl7setMuteEb	FMOD::ChannelControl::setMute(bool)
+000b1904	   196	_ZN4FMOD14ChannelControl7getMuteEPb	FMOD::ChannelControl::getMute(bool*)
+000b19c8	   252	_ZN4FMOD14ChannelControl19setReverbPropertiesEif	FMOD::ChannelControl::setReverbProperties(int, float)
+000b1ac4	   252	_ZN4FMOD14ChannelControl19getReverbPropertiesEiPf	FMOD::ChannelControl::getReverbProperties(int, float*)
+000b1bc0	   196	_ZN4FMOD14ChannelControl14setLowPassGainEf	FMOD::ChannelControl::setLowPassGain(float)
+000b1c84	   196	_ZN4FMOD14ChannelControl14getLowPassGainEPf	FMOD::ChannelControl::getLowPassGain(float*)
+000b1d48	   196	_ZN4FMOD14ChannelControl7setModeEj	FMOD::ChannelControl::setMode(unsigned int)
+000b1e0c	   196	_ZN4FMOD14ChannelControl7getModeEPj	FMOD::ChannelControl::getMode(unsigned int*)
+000b1ed0	   200	_ZN4FMOD14ChannelControl11setCallbackEPF11FMOD_RESULTP19FMOD_CHANNELCONTROL24FMOD_CHANNELCONTROL_TYPE33FMOD_CHANNELCONTROL_CALLBACK_TYPEPvS6_E	FMOD::ChannelControl::setCallback(FMOD_RESULT (*)(FMOD_CHANNELCONTROL*, FMOD_CHANNELCONTROL_TYPE, FMOD_CHANNELCONTROL_CALLBACK_TYPE, void*, void*))
+000b1f98	   212	_ZN4FMOD14ChannelControl9isPlayingEPb	FMOD::ChannelControl::isPlaying(bool*)
+000b206c	   196	_ZN4FMOD14ChannelControl6setPanEf	FMOD::ChannelControl::setPan(float)
+000b2130	   552	_ZN4FMOD14ChannelControl18setMixLevelsOutputEffffffff	FMOD::ChannelControl::setMixLevelsOutput(float, float, float, float, float, float, float, float)
+000b2358	   252	_ZN4FMOD14ChannelControl17setMixLevelsInputEPfi	FMOD::ChannelControl::setMixLevelsInput(float*, int)
+000b2454	   356	_ZN4FMOD14ChannelControl12setMixMatrixEPfiii	FMOD::ChannelControl::setMixMatrix(float*, int, int, int)
+000b25b8	   352	_ZN4FMOD14ChannelControl12getMixMatrixEPfPiS2_i	FMOD::ChannelControl::getMixMatrix(float*, int*, int*, int)
+000b2718	   336	_ZN4FMOD14ChannelControl11getDSPClockEPyS1_	FMOD::ChannelControl::getDSPClock(unsigned long long*, unsigned long long*)
+000b2868	   348	_ZN4FMOD14ChannelControl8setDelayEyyb	FMOD::ChannelControl::setDelay(unsigned long long, unsigned long long, bool)
+000b29c4	   376	_ZN4FMOD14ChannelControl8getDelayEPyS1_Pb	FMOD::ChannelControl::getDelay(unsigned long long*, unsigned long long*, bool*)
+000b2b3c	   276	_ZN4FMOD14ChannelControl12addFadePointEyf	FMOD::ChannelControl::addFadePoint(unsigned long long, float)
+000b2c50	   276	_ZN4FMOD14ChannelControl16setFadePointRampEyf	FMOD::ChannelControl::setFadePointRamp(unsigned long long, float)
+000b2d64	   296	_ZN4FMOD14ChannelControl16removeFadePointsEyy	FMOD::ChannelControl::removeFadePoints(unsigned long long, unsigned long long)
+000b2e8c	   392	_ZN4FMOD14ChannelControl13getFadePointsEPjPyPf	FMOD::ChannelControl::getFadePoints(unsigned int*, unsigned long long*, float*)
+000b3014	   252	_ZN4FMOD14ChannelControl6getDSPEiPPNS_3DSPE	FMOD::ChannelControl::getDSP(int, FMOD::DSP**)
+000b3110	   252	_ZN4FMOD14ChannelControl6addDSPEiPNS_3DSPE	FMOD::ChannelControl::addDSP(int, FMOD::DSP*)
+000b320c	   196	_ZN4FMOD14ChannelControl9removeDSPEPNS_3DSPE	FMOD::ChannelControl::removeDSP(FMOD::DSP*)
+000b32d0	   196	_ZN4FMOD14ChannelControl10getNumDSPsEPi	FMOD::ChannelControl::getNumDSPs(int*)
+000b3394	   252	_ZN4FMOD14ChannelControl11setDSPIndexEPNS_3DSPEi	FMOD::ChannelControl::setDSPIndex(FMOD::DSP*, int)
+000b3490	   252	_ZN4FMOD14ChannelControl11getDSPIndexEPNS_3DSPEPi	FMOD::ChannelControl::getDSPIndex(FMOD::DSP*, int*)
+000b358c	   196	_ZN4FMOD14ChannelControl14overridePanDSPEPNS_3DSPE	FMOD::ChannelControl::overridePanDSP(FMOD::DSP*)
+000b3650	   304	_ZN4FMOD14ChannelControl15set3DAttributesEPK11FMOD_VECTORS3_S3_	FMOD::ChannelControl::set3DAttributes(FMOD_VECTOR const*, FMOD_VECTOR const*, FMOD_VECTOR const*)
+000b3780	   304	_ZN4FMOD14ChannelControl15get3DAttributesEP11FMOD_VECTORS2_S2_	FMOD::ChannelControl::get3DAttributes(FMOD_VECTOR*, FMOD_VECTOR*, FMOD_VECTOR*)
+000b38b0	   252	_ZN4FMOD14ChannelControl19set3DMinMaxDistanceEff	FMOD::ChannelControl::set3DMinMaxDistance(float, float)
+000b39ac	   252	_ZN4FMOD14ChannelControl19get3DMinMaxDistanceEPfS1_	FMOD::ChannelControl::get3DMinMaxDistance(float*, float*)
+000b3aa8	   304	_ZN4FMOD14ChannelControl17set3DConeSettingsEfff	FMOD::ChannelControl::set3DConeSettings(float, float, float)
+000b3bd8	   304	_ZN4FMOD14ChannelControl17get3DConeSettingsEPfS1_S1_	FMOD::ChannelControl::get3DConeSettings(float*, float*, float*)
+000b3d08	   196	_ZN4FMOD14ChannelControl20set3DConeOrientationEP11FMOD_VECTOR	FMOD::ChannelControl::set3DConeOrientation(FMOD_VECTOR*)
+000b3dcc	   196	_ZN4FMOD14ChannelControl20get3DConeOrientationEP11FMOD_VECTOR	FMOD::ChannelControl::get3DConeOrientation(FMOD_VECTOR*)
+000b3e90	   252	_ZN4FMOD14ChannelControl18set3DCustomRolloffEP11FMOD_VECTORi	FMOD::ChannelControl::set3DCustomRolloff(FMOD_VECTOR*, int)
+000b3f8c	   252	_ZN4FMOD14ChannelControl18get3DCustomRolloffEPP11FMOD_VECTORPi	FMOD::ChannelControl::get3DCustomRolloff(FMOD_VECTOR**, int*)
+000b4088	   252	_ZN4FMOD14ChannelControl14set3DOcclusionEff	FMOD::ChannelControl::set3DOcclusion(float, float)
+000b4184	   252	_ZN4FMOD14ChannelControl14get3DOcclusionEPfS1_	FMOD::ChannelControl::get3DOcclusion(float*, float*)
+000b4280	   196	_ZN4FMOD14ChannelControl11set3DSpreadEf	FMOD::ChannelControl::set3DSpread(float)
+000b4344	   196	_ZN4FMOD14ChannelControl11get3DSpreadEPf	FMOD::ChannelControl::get3DSpread(float*)
+000b4408	   196	_ZN4FMOD14ChannelControl10set3DLevelEf	FMOD::ChannelControl::set3DLevel(float)
+000b44cc	   196	_ZN4FMOD14ChannelControl10get3DLevelEPf	FMOD::ChannelControl::get3DLevel(float*)
+000b4590	   196	_ZN4FMOD14ChannelControl17set3DDopplerLevelEf	FMOD::ChannelControl::set3DDopplerLevel(float)
+000b4654	   196	_ZN4FMOD14ChannelControl17get3DDopplerLevelEPf	FMOD::ChannelControl::get3DDopplerLevel(float*)
+000b4718	   304	_ZN4FMOD14ChannelControl19set3DDistanceFilterEbff	FMOD::ChannelControl::set3DDistanceFilter(bool, float, float)
+000b4848	   304	_ZN4FMOD14ChannelControl19get3DDistanceFilterEPbPfS2_	FMOD::ChannelControl::get3DDistanceFilter(bool*, float*, float*)
+000b4978	   188	_ZN4FMOD14ChannelControl11setUserDataEPv	FMOD::ChannelControl::setUserData(void*)
+000b4a34	   188	_ZN4FMOD14ChannelControl11getUserDataEPPv	FMOD::ChannelControl::getUserData(void**)
+000b4af0	   172	_ZN4FMOD12ChannelGroup7releaseEv	FMOD::ChannelGroup::release()
+000b4b9c	   252	_ZN4FMOD12ChannelGroup8addGroupEPS0_bPPNS_13DSPConnectionE	FMOD::ChannelGroup::addGroup(FMOD::ChannelGroup*, bool, FMOD::DSPConnection**)
+000b4c98	   188	_ZN4FMOD12ChannelGroup12getNumGroupsEPi	FMOD::ChannelGroup::getNumGroups(int*)
+000b4d54	   244	_ZN4FMOD12ChannelGroup8getGroupEiPPS0_	FMOD::ChannelGroup::getGroup(int, FMOD::ChannelGroup**)
+000b4e48	   188	_ZN4FMOD12ChannelGroup14getParentGroupEPPS0_	FMOD::ChannelGroup::getParentGroup(FMOD::ChannelGroup**)
+000b4f04	   244	_ZN4FMOD12ChannelGroup7getNameEPci	FMOD::ChannelGroup::getName(char*, int)
+000b4ff8	   188	_ZN4FMOD12ChannelGroup14getNumChannelsEPi	FMOD::ChannelGroup::getNumChannels(int*)
+000b50b4	   244	_ZN4FMOD12ChannelGroup10getChannelEiPPNS_7ChannelE	FMOD::ChannelGroup::getChannel(int, FMOD::Channel**)
+000b5b70	   180	_ZN4FMOD3DSP7releaseEv	FMOD::DSP::release()
+000b5c24	   172	_ZN4FMOD3DSP15getSystemObjectEPPNS_6SystemE	FMOD::DSP::getSystemObject(FMOD::System**)
+000b5cd0	   304	_ZN4FMOD3DSP8addInputEPS0_PPNS_13DSPConnectionE23FMOD_DSPCONNECTION_TYPE	FMOD::DSP::addInput(FMOD::DSP*, FMOD::DSPConnection**, FMOD_DSPCONNECTION_TYPE)
+000b5e00	   244	_ZN4FMOD3DSP14disconnectFromEPS0_PNS_13DSPConnectionE	FMOD::DSP::disconnectFrom(FMOD::DSP*, FMOD::DSPConnection*)
+000b5ef4	   244	_ZN4FMOD3DSP13disconnectAllEbb	FMOD::DSP::disconnectAll(bool, bool)
+000b5fe8	   196	_ZN4FMOD3DSP12getNumInputsEPi	FMOD::DSP::getNumInputs(int*)
+000b60ac	   196	_ZN4FMOD3DSP13getNumOutputsEPi	FMOD::DSP::getNumOutputs(int*)
+000b6170	   304	_ZN4FMOD3DSP8getInputEiPPS0_PPNS_13DSPConnectionE	FMOD::DSP::getInput(int, FMOD::DSP**, FMOD::DSPConnection**)
+000b62a0	   304	_ZN4FMOD3DSP9getOutputEiPPS0_PPNS_13DSPConnectionE	FMOD::DSP::getOutput(int, FMOD::DSP**, FMOD::DSPConnection**)
+000b63d0	   192	_ZN4FMOD3DSP9setActiveEb	FMOD::DSP::setActive(bool)
+000b6490	   192	_ZN4FMOD3DSP9getActiveEPb	FMOD::DSP::getActive(bool*)
+000b6550	   188	_ZN4FMOD3DSP9setBypassEb	FMOD::DSP::setBypass(bool)
+000b660c	   192	_ZN4FMOD3DSP9getBypassEPb	FMOD::DSP::getBypass(bool*)
+000b66cc	   296	_ZN4FMOD3DSP12setWetDryMixEfff	FMOD::DSP::setWetDryMix(float, float, float)
+000b67f4	   296	_ZN4FMOD3DSP12getWetDryMixEPfS1_S1_	FMOD::DSP::getWetDryMix(float*, float*, float*)
+000b691c	   296	_ZN4FMOD3DSP16setChannelFormatEji16FMOD_SPEAKERMODE	FMOD::DSP::setChannelFormat(unsigned int, int, FMOD_SPEAKERMODE)
+000b6a44	   296	_ZN4FMOD3DSP16getChannelFormatEPjPiP16FMOD_SPEAKERMODE	FMOD::DSP::getChannelFormat(unsigned int*, int*, FMOD_SPEAKERMODE*)
+000b6b6c	   444	_ZN4FMOD3DSP22getOutputChannelFormatEji16FMOD_SPEAKERMODEPjPiPS1_	FMOD::DSP::getOutputChannelFormat(unsigned int, int, FMOD_SPEAKERMODE, unsigned int*, int*, FMOD_SPEAKERMODE*)
+000b6d28	   172	_ZN4FMOD3DSP5resetEv	FMOD::DSP::reset()
+000b6dd4	   228	_ZN4FMOD3DSP17setParameterFloatEif	FMOD::DSP::setParameterFloat(int, float)
+000b6eb8	   228	_ZN4FMOD3DSP15setParameterIntEii	FMOD::DSP::setParameterInt(int, int)
+000b6f9c	   228	_ZN4FMOD3DSP16setParameterBoolEib	FMOD::DSP::setParameterBool(int, bool)
+000b7080	   280	_ZN4FMOD3DSP16setParameterDataEiPvj	FMOD::DSP::setParameterData(int, void*, unsigned int)
+000b7198	   328	_ZN4FMOD3DSP17getParameterFloatEiPfPci	FMOD::DSP::getParameterFloat(int, float*, char*, int)
+000b72e0	   328	_ZN4FMOD3DSP15getParameterIntEiPiPci	FMOD::DSP::getParameterInt(int, int*, char*, int)
+000b7428	   328	_ZN4FMOD3DSP16getParameterBoolEiPbPci	FMOD::DSP::getParameterBool(int, bool*, char*, int)
+000b7570	   376	_ZN4FMOD3DSP16getParameterDataEiPPvPjPci	FMOD::DSP::getParameterData(int, void**, unsigned int*, char*, int)
+000b76e8	   172	_ZN4FMOD3DSP16getNumParametersEPi	FMOD::DSP::getNumParameters(int*)
+000b7794	   228	_ZN4FMOD3DSP16getParameterInfoEiPP23FMOD_DSP_PARAMETER_DESC	FMOD::DSP::getParameterInfo(int, FMOD_DSP_PARAMETER_DESC**)
+000b7878	   228	_ZN4FMOD3DSP21getDataParameterIndexEiPi	FMOD::DSP::getDataParameterIndex(int, int*)
+000b795c	   244	_ZN4FMOD3DSP16showConfigDialogEPvb	FMOD::DSP::showConfigDialog(void*, bool)
+000b7a50	   376	_ZN4FMOD3DSP7getInfoEPcPjPiS3_S3_	FMOD::DSP::getInfo(char*, unsigned int*, int*, int*, int*)
+000b7bc8	   188	_ZN4FMOD3DSP7getTypeEP13FMOD_DSP_TYPE	FMOD::DSP::getType(FMOD_DSP_TYPE*)
+000b7c84	   188	_ZN4FMOD3DSP7getIdleEPb	FMOD::DSP::getIdle(bool*)
+000b7d40	   172	_ZN4FMOD3DSP11setUserDataEPv	FMOD::DSP::setUserData(void*)
+000b7dec	   172	_ZN4FMOD3DSP11getUserDataEPPv	FMOD::DSP::getUserData(void**)
+000b7e98	   244	_ZN4FMOD3DSP18setMeteringEnabledEbb	FMOD::DSP::setMeteringEnabled(bool, bool)
+000b7f8c	   244	_ZN4FMOD3DSP18getMeteringEnabledEPbS1_	FMOD::DSP::getMeteringEnabled(bool*, bool*)
+000b8080	   244	_ZN4FMOD3DSP15getMeteringInfoEP22FMOD_DSP_METERING_INFOS2_	FMOD::DSP::getMeteringInfo(FMOD_DSP_METERING_INFO*, FMOD_DSP_METERING_INFO*)
+000b8174	    40	_ZN4FMOD8Geometry7releaseEv	FMOD::Geometry::release()
+000b819c	    88	_ZN4FMOD8Geometry10addPolygonEffbiPK11FMOD_VECTORPi	FMOD::Geometry::addPolygon(float, float, bool, int, FMOD_VECTOR const*, int*)
+000b81f4	    48	_ZN4FMOD8Geometry14getNumPolygonsEPi	FMOD::Geometry::getNumPolygons(int*)
+000b8224	    56	_ZN4FMOD8Geometry14getMaxPolygonsEPiS1_	FMOD::Geometry::getMaxPolygons(int*, int*)
+000b825c	    56	_ZN4FMOD8Geometry21getPolygonNumVerticesEiPi	FMOD::Geometry::getPolygonNumVertices(int, int*)
+000b8294	    64	_ZN4FMOD8Geometry16setPolygonVertexEiiPK11FMOD_VECTOR	FMOD::Geometry::setPolygonVertex(int, int, FMOD_VECTOR const*)
+000b82d4	    64	_ZN4FMOD8Geometry16getPolygonVertexEiiP11FMOD_VECTOR	FMOD::Geometry::getPolygonVertex(int, int, FMOD_VECTOR*)
+000b8314	    72	_ZN4FMOD8Geometry20setPolygonAttributesEiffb	FMOD::Geometry::setPolygonAttributes(int, float, float, bool)
+000b835c	    72	_ZN4FMOD8Geometry20getPolygonAttributesEiPfS1_Pb	FMOD::Geometry::getPolygonAttributes(int, float*, float*, bool*)
+000b83a4	    48	_ZN4FMOD8Geometry9setActiveEb	FMOD::Geometry::setActive(bool)
+000b83d4	    48	_ZN4FMOD8Geometry9getActiveEPb	FMOD::Geometry::getActive(bool*)
+000b8404	    56	_ZN4FMOD8Geometry11setRotationEPK11FMOD_VECTORS3_	FMOD::Geometry::setRotation(FMOD_VECTOR const*, FMOD_VECTOR const*)
+000b843c	    56	_ZN4FMOD8Geometry11getRotationEP11FMOD_VECTORS2_	FMOD::Geometry::getRotation(FMOD_VECTOR*, FMOD_VECTOR*)
+000b8474	    48	_ZN4FMOD8Geometry11setPositionEPK11FMOD_VECTOR	FMOD::Geometry::setPosition(FMOD_VECTOR const*)
+000b84a4	    48	_ZN4FMOD8Geometry11getPositionEP11FMOD_VECTOR	FMOD::Geometry::getPosition(FMOD_VECTOR*)
+000b84d4	    48	_ZN4FMOD8Geometry8setScaleEPK11FMOD_VECTOR	FMOD::Geometry::setScale(FMOD_VECTOR const*)
+000b8504	    48	_ZN4FMOD8Geometry8getScaleEP11FMOD_VECTOR	FMOD::Geometry::getScale(FMOD_VECTOR*)
+000b8534	    56	_ZN4FMOD8Geometry4saveEPvPi	FMOD::Geometry::save(void*, int*)
+000b856c	    48	_ZN4FMOD8Geometry11setUserDataEPv	FMOD::Geometry::setUserData(void*)
+000b859c	    48	_ZN4FMOD8Geometry11getUserDataEPPv	FMOD::Geometry::getUserData(void**)
+000ba434	   156	_ZN4FMOD8Reverb3D7releaseEv	FMOD::Reverb3D::release()
+000ba4d0	   176	_ZN4FMOD8Reverb3D15set3DAttributesEPK11FMOD_VECTORff	FMOD::Reverb3D::set3DAttributes(FMOD_VECTOR const*, float, float)
+000ba580	   276	_ZN4FMOD8Reverb3D15get3DAttributesEP11FMOD_VECTORPfS3_	FMOD::Reverb3D::get3DAttributes(FMOD_VECTOR*, float*, float*)
+000ba694	   168	_ZN4FMOD8Reverb3D13setPropertiesEPK22FMOD_REVERB_PROPERTIES	FMOD::Reverb3D::setProperties(FMOD_REVERB_PROPERTIES const*)
+000ba73c	   168	_ZN4FMOD8Reverb3D13getPropertiesEP22FMOD_REVERB_PROPERTIES	FMOD::Reverb3D::getProperties(FMOD_REVERB_PROPERTIES*)
+000ba7e4	   168	_ZN4FMOD8Reverb3D9setActiveEb	FMOD::Reverb3D::setActive(bool)
+000ba88c	   168	_ZN4FMOD8Reverb3D9getActiveEPb	FMOD::Reverb3D::getActive(bool*)
+000ba934	   168	_ZN4FMOD8Reverb3D11setUserDataEPv	FMOD::Reverb3D::setUserData(void*)
+000ba9dc	   168	_ZN4FMOD8Reverb3D11getUserDataEPPv	FMOD::Reverb3D::getUserData(void**)
+000baa84	   208	_ZN4FMOD5Sound7releaseEv	FMOD::Sound::release()
+000bab54	   180	_ZN4FMOD5Sound15getSystemObjectEPPNS_6SystemE	FMOD::Sound::getSystemObject(FMOD::System**)
+000bac08	   500	_ZN4FMOD5Sound4lockEjjPPvS2_PjS3_	FMOD::Sound::lock(unsigned int, unsigned int, void**, void**, unsigned int*, unsigned int*)
+000badfc	   404	_ZN4FMOD5Sound6unlockEPvS1_jj	FMOD::Sound::unlock(void*, void*, unsigned int, unsigned int)
+000baf90	   304	_ZN4FMOD5Sound11setDefaultsEfi	FMOD::Sound::setDefaults(float, int)
+000bb0c0	   292	_ZN4FMOD5Sound11getDefaultsEPfPi	FMOD::Sound::getDefaults(float*, int*)
+000bb1e4	   304	_ZN4FMOD5Sound19set3DMinMaxDistanceEff	FMOD::Sound::set3DMinMaxDistance(float, float)
+000bb314	   316	_ZN4FMOD5Sound19get3DMinMaxDistanceEPfS1_	FMOD::Sound::get3DMinMaxDistance(float*, float*)
+000bb450	   380	_ZN4FMOD5Sound17set3DConeSettingsEfff	FMOD::Sound::set3DConeSettings(float, float, float)
+000bb5cc	   368	_ZN4FMOD5Sound17get3DConeSettingsEPfS1_S1_	FMOD::Sound::get3DConeSettings(float*, float*, float*)
+000bb73c	   328	_ZN4FMOD5Sound18set3DCustomRolloffEP11FMOD_VECTORi	FMOD::Sound::set3DCustomRolloff(FMOD_VECTOR*, int)
+000bb884	   316	_ZN4FMOD5Sound18get3DCustomRolloffEPP11FMOD_VECTORPi	FMOD::Sound::get3DCustomRolloff(FMOD_VECTOR**, int*)
+000bb9c0	   304	_ZN4FMOD5Sound11setSubSoundEiPS0_	FMOD::Sound::setSubSound(int, FMOD::Sound*)
+000bbaf0	   320	_ZN4FMOD5Sound11getSubSoundEiPPS0_	FMOD::Sound::getSubSound(int, FMOD::Sound**)
+000bbc30	   124	_ZN4FMOD5Sound17getSubSoundParentEPPS0_	FMOD::Sound::getSubSoundParent(FMOD::Sound**)
+000bbcac	   304	_ZN4FMOD5Sound7getNameEPci	FMOD::Sound::getName(char*, int)
+000bbddc	   304	_ZN4FMOD5Sound9getLengthEPjj	FMOD::Sound::getLength(unsigned int*, unsigned int)
+000bbf0c	   392	_ZN4FMOD5Sound9getFormatEP15FMOD_SOUND_TYPEP17FMOD_SOUND_FORMATPiS5_	FMOD::Sound::getFormat(FMOD_SOUND_TYPE*, FMOD_SOUND_FORMAT*, int*, int*)
+000bc094	   236	_ZN4FMOD5Sound15getNumSubSoundsEPi	FMOD::Sound::getNumSubSounds(int*)
+000bc180	   304	_ZN4FMOD5Sound10getNumTagsEPiS1_	FMOD::Sound::getNumTags(int*, int*)
+000bc2b0	   356	_ZN4FMOD5Sound6getTagEPKciP8FMOD_TAG	FMOD::Sound::getTag(char const*, int, FMOD_TAG*)
+000bc414	   348	_ZN4FMOD5Sound12getOpenStateEP14FMOD_OPENSTATEPjPbS4_	FMOD::Sound::getOpenState(FMOD_OPENSTATE*, unsigned int*, bool*, bool*)
+000bc570	   356	_ZN4FMOD5Sound8readDataEPvjPj	FMOD::Sound::readData(void*, unsigned int, unsigned int*)
+000bc6d4	   248	_ZN4FMOD5Sound8seekDataEj	FMOD::Sound::seekData(unsigned int)
+000bc7cc	   276	_ZN4FMOD5Sound13setSoundGroupEPNS_10SoundGroupE	FMOD::Sound::setSoundGroup(FMOD::SoundGroup*)
+000bc8e0	   236	_ZN4FMOD5Sound13getSoundGroupEPPNS_10SoundGroupE	FMOD::Sound::getSoundGroup(FMOD::SoundGroup**)
+000bc9cc	   248	_ZN4FMOD5Sound16getNumSyncPointsEPi	FMOD::Sound::getNumSyncPoints(int*)
+000bcac4	   304	_ZN4FMOD5Sound12getSyncPointEiPP14FMOD_SYNCPOINT	FMOD::Sound::getSyncPoint(int, FMOD_SYNCPOINT**)
+000bcbf4	   452	_ZN4FMOD5Sound16getSyncPointInfoEP14FMOD_SYNCPOINTPciPjj	FMOD::Sound::getSyncPointInfo(FMOD_SYNCPOINT*, char*, int, unsigned int*, unsigned int)
+000bcdb8	   416	_ZN4FMOD5Sound12addSyncPointEjjPKcPP14FMOD_SYNCPOINT	FMOD::Sound::addSyncPoint(unsigned int, unsigned int, char const*, FMOD_SYNCPOINT**)
+000bcf58	   248	_ZN4FMOD5Sound15deleteSyncPointEP14FMOD_SYNCPOINT	FMOD::Sound::deleteSyncPoint(FMOD_SYNCPOINT*)
+000bd050	   248	_ZN4FMOD5Sound7setModeEj	FMOD::Sound::setMode(unsigned int)
+000bd148	   236	_ZN4FMOD5Sound7getModeEPj	FMOD::Sound::getMode(unsigned int*)
+000bd234	   248	_ZN4FMOD5Sound12setLoopCountEi	FMOD::Sound::setLoopCount(int)
+000bd32c	   236	_ZN4FMOD5Sound12getLoopCountEPi	FMOD::Sound::getLoopCount(int*)
+000bd418	   404	_ZN4FMOD5Sound13setLoopPointsEjjjj	FMOD::Sound::setLoopPoints(unsigned int, unsigned int, unsigned int, unsigned int)
+000bd5ac	   404	_ZN4FMOD5Sound13getLoopPointsEPjjS1_j	FMOD::Sound::getLoopPoints(unsigned int*, unsigned int, unsigned int*, unsigned int)
+000bd740	   272	_ZN4FMOD5Sound19getMusicNumChannelsEPi	FMOD::Sound::getMusicNumChannels(int*)
+000bd850	   328	_ZN4FMOD5Sound21setMusicChannelVolumeEif	FMOD::Sound::setMusicChannelVolume(int, float)
+000bd998	   328	_ZN4FMOD5Sound21getMusicChannelVolumeEiPf	FMOD::Sound::getMusicChannelVolume(int, float*)
+000bdae0	   272	_ZN4FMOD5Sound13setMusicSpeedEf	FMOD::Sound::setMusicSpeed(float)
+000bdbf0	   272	_ZN4FMOD5Sound13getMusicSpeedEPf	FMOD::Sound::getMusicSpeed(float*)
+000bdd00	   180	_ZN4FMOD5Sound11setUserDataEPv	FMOD::Sound::setUserData(void*)
+000bddb4	   180	_ZN4FMOD5Sound11getUserDataEPPv	FMOD::Sound::getUserData(void**)
+000bde68	   168	_ZN4FMOD10SoundGroup7releaseEv	FMOD::SoundGroup::release()
+000bdf10	   184	_ZN4FMOD10SoundGroup15getSystemObjectEPPNS_6SystemE	FMOD::SoundGroup::getSystemObject(FMOD::System**)
+000bdfc8	   184	_ZN4FMOD10SoundGroup13setMaxAudibleEi	FMOD::SoundGroup::setMaxAudible(int)
+000be080	   184	_ZN4FMOD10SoundGroup13getMaxAudibleEPi	FMOD::SoundGroup::getMaxAudible(int*)
+000be138	   184	_ZN4FMOD10SoundGroup21setMaxAudibleBehaviorE24FMOD_SOUNDGROUP_BEHAVIOR	FMOD::SoundGroup::setMaxAudibleBehavior(FMOD_SOUNDGROUP_BEHAVIOR)
+000be1f0	   184	_ZN4FMOD10SoundGroup21getMaxAudibleBehaviorEP24FMOD_SOUNDGROUP_BEHAVIOR	FMOD::SoundGroup::getMaxAudibleBehavior(FMOD_SOUNDGROUP_BEHAVIOR*)
+000be2a8	   184	_ZN4FMOD10SoundGroup16setMuteFadeSpeedEf	FMOD::SoundGroup::setMuteFadeSpeed(float)
+000be360	   184	_ZN4FMOD10SoundGroup16getMuteFadeSpeedEPf	FMOD::SoundGroup::getMuteFadeSpeed(float*)
+000be418	   184	_ZN4FMOD10SoundGroup9setVolumeEf	FMOD::SoundGroup::setVolume(float)
+000be4d0	   184	_ZN4FMOD10SoundGroup9getVolumeEPf	FMOD::SoundGroup::getVolume(float*)
+000be588	   168	_ZN4FMOD10SoundGroup4stopEv	FMOD::SoundGroup::stop()
+000be630	   240	_ZN4FMOD10SoundGroup7getNameEPci	FMOD::SoundGroup::getName(char*, int)
+000be720	   184	_ZN4FMOD10SoundGroup12getNumSoundsEPi	FMOD::SoundGroup::getNumSounds(int*)
+000be7d8	   240	_ZN4FMOD10SoundGroup8getSoundEiPPNS_5SoundE	FMOD::SoundGroup::getSound(int, FMOD::Sound**)
+000be8c8	   184	_ZN4FMOD10SoundGroup13getNumPlayingEPi	FMOD::SoundGroup::getNumPlaying(int*)
+000be980	   184	_ZN4FMOD10SoundGroup11setUserDataEPv	FMOD::SoundGroup::setUserData(void*)
+000bea38	   184	_ZN4FMOD10SoundGroup11getUserDataEPPv	FMOD::SoundGroup::getUserData(void**)
+000beaf0	   204	_ZN4FMOD6System7releaseEv	FMOD::System::release()
+000bebbc	   184	_ZN4FMOD6System9setOutputE15FMOD_OUTPUTTYPE	FMOD::System::setOutput(FMOD_OUTPUTTYPE)
+000bec74	   184	_ZN4FMOD6System9getOutputEP15FMOD_OUTPUTTYPE	FMOD::System::getOutput(FMOD_OUTPUTTYPE*)
+000bed2c	   184	_ZN4FMOD6System13getNumDriversEPi	FMOD::System::getNumDrivers(int*)
+000bede4	   484	_ZN4FMOD6System13getDriverInfoEiPciP9FMOD_GUIDPiP16FMOD_SPEAKERMODES4_	FMOD::System::getDriverInfo(int, char*, int, FMOD_GUID*, int*, FMOD_SPEAKERMODE*, int*)
+000befc8	   184	_ZN4FMOD6System9setDriverEi	FMOD::System::setDriver(int)
+000bf080	   184	_ZN4FMOD6System9getDriverEPi	FMOD::System::getDriver(int*)
+000bf138	   184	_ZN4FMOD6System19setSoftwareChannelsEi	FMOD::System::setSoftwareChannels(int)
+000bf1f0	   184	_ZN4FMOD6System19getSoftwareChannelsEPi	FMOD::System::getSoftwareChannels(int*)
+000bf2a8	   292	_ZN4FMOD6System17setSoftwareFormatEi16FMOD_SPEAKERMODEi	FMOD::System::setSoftwareFormat(int, FMOD_SPEAKERMODE, int)
+000bf3cc	   308	_ZN4FMOD6System17getSoftwareFormatEPiP16FMOD_SPEAKERMODES1_	FMOD::System::getSoftwareFormat(int*, FMOD_SPEAKERMODE*, int*)
+000bf500	   240	_ZN4FMOD6System16setDSPBufferSizeEji	FMOD::System::setDSPBufferSize(unsigned int, int)
+000bf5f0	   240	_ZN4FMOD6System16getDSPBufferSizeEPjPi	FMOD::System::getDSPBufferSize(unsigned int*, int*)
+000bf6e0	   520	_ZN4FMOD6System13setFileSystemEPF11FMOD_RESULTPKcPjPPvS5_EPFS1_S5_S5_EPFS1_S5_S5_jS4_S5_EPFS1_S5_jS5_EPFS1_P18FMOD_ASYNCREADINFOS5_ESI_i	FMOD::System::setFileSystem(FMOD_RESULT (*)(char const*, unsigned int*, void**, void*), FMOD_RESULT (*)(void*, void*), FMOD_RESULT (*)(void*, void*, unsigned int, unsigned int*, void*), FMOD_RESULT (*)(void*, unsigned int, void*), FMOD_RESULT (*)(FMOD_ASYNCREADINFO*, void*), FMOD_RESULT (*)(FMOD_ASYNCREADINFO*, void*), int)
+000bf8e8	   360	_ZN4FMOD6System16attachFileSystemEPF11FMOD_RESULTPKcPjPPvS5_EPFS1_S5_S5_EPFS1_S5_S5_jS4_S5_EPFS1_S5_jS5_E	FMOD::System::attachFileSystem(FMOD_RESULT (*)(char const*, unsigned int*, void**, void*), FMOD_RESULT (*)(void*, void*), FMOD_RESULT (*)(void*, void*, unsigned int, unsigned int*, void*), FMOD_RESULT (*)(void*, unsigned int, void*))
+000bfa50	   184	_ZN4FMOD6System19setAdvancedSettingsEP21FMOD_ADVANCEDSETTINGS	FMOD::System::setAdvancedSettings(FMOD_ADVANCEDSETTINGS*)
+000bfb08	   184	_ZN4FMOD6System19getAdvancedSettingsEP21FMOD_ADVANCEDSETTINGS	FMOD::System::getAdvancedSettings(FMOD_ADVANCEDSETTINGS*)
+000bfbc0	   244	_ZN4FMOD6System11setCallbackEPF11FMOD_RESULTP11FMOD_SYSTEMjPvS4_S4_Ej	FMOD::System::setCallback(FMOD_RESULT (*)(FMOD_SYSTEM*, unsigned int, void*, void*, void*), unsigned int)
+000bfcb4	   184	_ZN4FMOD6System13setPluginPathEPKc	FMOD::System::setPluginPath(char const*)
+000bfd6c	   292	_ZN4FMOD6System10loadPluginEPKcPjj	FMOD::System::loadPlugin(char const*, unsigned int*, unsigned int)
+000bfe90	   184	_ZN4FMOD6System12unloadPluginEj	FMOD::System::unloadPlugin(unsigned int)
+000bff48	   240	_ZN4FMOD6System13getNumPluginsE15FMOD_PLUGINTYPEPi	FMOD::System::getNumPlugins(FMOD_PLUGINTYPE, int*)
+000c0038	   292	_ZN4FMOD6System15getPluginHandleE15FMOD_PLUGINTYPEiPj	FMOD::System::getPluginHandle(FMOD_PLUGINTYPE, int, unsigned int*)
+000c015c	   388	_ZN4FMOD6System13getPluginInfoEjP15FMOD_PLUGINTYPEPciPj	FMOD::System::getPluginInfo(unsigned int, FMOD_PLUGINTYPE*, char*, int, unsigned int*)
+000c02e0	   184	_ZN4FMOD6System17setOutputByPluginEj	FMOD::System::setOutputByPlugin(unsigned int)
+000c0398	   184	_ZN4FMOD6System17getOutputByPluginEPj	FMOD::System::getOutputByPlugin(unsigned int*)
+000c0450	   240	_ZN4FMOD6System17createDSPByPluginEjPPNS_3DSPE	FMOD::System::createDSPByPlugin(unsigned int, FMOD::DSP**)
+000c0540	   240	_ZN4FMOD6System18getDSPInfoByPluginEjPPK20FMOD_DSP_DESCRIPTION	FMOD::System::getDSPInfoByPlugin(unsigned int, FMOD_DSP_DESCRIPTION const**)
+000c0630	   292	_ZN4FMOD6System13registerCodecEP22FMOD_CODEC_DESCRIPTIONPjj	FMOD::System::registerCodec(FMOD_CODEC_DESCRIPTION*, unsigned int*, unsigned int)
+000c0754	   240	_ZN4FMOD6System11registerDSPEPK20FMOD_DSP_DESCRIPTIONPj	FMOD::System::registerDSP(FMOD_DSP_DESCRIPTION const*, unsigned int*)
+000c0844	   240	_ZN4FMOD6System14registerOutputEPK23FMOD_OUTPUT_DESCRIPTIONPj	FMOD::System::registerOutput(FMOD_OUTPUT_DESCRIPTION const*, unsigned int*)
+000c0934	   280	_ZN4FMOD6System4initEijPv	FMOD::System::init(int, unsigned int, void*)
+000c0a4c	   204	_ZN4FMOD6System5closeEv	FMOD::System::close()
+000c0b18	   168	_ZN4FMOD6System6updateEv	FMOD::System::update()
+000c0bc0	   340	_ZN4FMOD6System18setSpeakerPositionE12FMOD_SPEAKERffb	FMOD::System::setSpeakerPosition(FMOD_SPEAKER, float, float, bool)
+000c0d14	   340	_ZN4FMOD6System18getSpeakerPositionE12FMOD_SPEAKERPfS2_Pb	FMOD::System::getSpeakerPosition(FMOD_SPEAKER, float*, float*, bool*)
+000c0e68	   240	_ZN4FMOD6System19setStreamBufferSizeEjj	FMOD::System::setStreamBufferSize(unsigned int, unsigned int)
+000c0f58	   240	_ZN4FMOD6System19getStreamBufferSizeEPjS1_	FMOD::System::getStreamBufferSize(unsigned int*, unsigned int*)
+000c1048	   292	_ZN4FMOD6System13set3DSettingsEfff	FMOD::System::set3DSettings(float, float, float)
+000c116c	   292	_ZN4FMOD6System13get3DSettingsEPfS1_S1_	FMOD::System::get3DSettings(float*, float*, float*)
+000c1290	   184	_ZN4FMOD6System17set3DNumListenersEi	FMOD::System::set3DNumListeners(int)
+000c1348	   184	_ZN4FMOD6System17get3DNumListenersEPi	FMOD::System::get3DNumListeners(int*)
+000c1400	   392	_ZN4FMOD6System23set3DListenerAttributesEiPK11FMOD_VECTORS3_S3_S3_	FMOD::System::set3DListenerAttributes(int, FMOD_VECTOR const*, FMOD_VECTOR const*, FMOD_VECTOR const*, FMOD_VECTOR const*)
+000c1588	   388	_ZN4FMOD6System23get3DListenerAttributesEiP11FMOD_VECTORS2_S2_S2_	FMOD::System::get3DListenerAttributes(int, FMOD_VECTOR*, FMOD_VECTOR*, FMOD_VECTOR*, FMOD_VECTOR*)
+000c170c	   188	_ZN4FMOD6System20set3DRolloffCallbackEPFfP19FMOD_CHANNELCONTROLfE	FMOD::System::set3DRolloffCallback(float (*)(FMOD_CHANNELCONTROL*, float))
+000c17c8	   168	_ZN4FMOD6System12mixerSuspendEv	FMOD::System::mixerSuspend()
+000c1870	   168	_ZN4FMOD6System11mixerResumeEv	FMOD::System::mixerResume()
+000c1918	   184	_ZN4FMOD6System22getSpeakerModeChannelsE16FMOD_SPEAKERMODEPi	FMOD::System::getSpeakerModeChannels(FMOD_SPEAKERMODE, int*)
+000c19d0	   200	_ZN4FMOD6System19getDefaultMixMatrixE16FMOD_SPEAKERMODES1_Pfi	FMOD::System::getDefaultMixMatrix(FMOD_SPEAKERMODE, FMOD_SPEAKERMODE, float*, int)
+000c1a98	   184	_ZN4FMOD6System10getVersionEPj	FMOD::System::getVersion(unsigned int*)
+000c1b50	   184	_ZN4FMOD6System15getOutputHandleEPPv	FMOD::System::getOutputHandle(void**)
+000c1c08	   184	_ZN4FMOD6System18getChannelsPlayingEPi	FMOD::System::getChannelsPlaying(int*)
+000c1cc0	   376	_ZN4FMOD6System11getCPUUsageEPfS1_S1_S1_S1_	FMOD::System::getCPUUsage(float*, float*, float*, float*, float*)
+000c1e38	   292	_ZN4FMOD6System11getSoundRAMEPiS1_S1_	FMOD::System::getSoundRAM(int*, int*, int*)
+000c1f5c	   340	_ZN4FMOD6System11createSoundEPKcjP22FMOD_CREATESOUNDEXINFOPPNS_5SoundE	FMOD::System::createSound(char const*, unsigned int, FMOD_CREATESOUNDEXINFO*, FMOD::Sound**)
+000c20b0	   340	_ZN4FMOD6System12createStreamEPKcjP22FMOD_CREATESOUNDEXINFOPPNS_5SoundE	FMOD::System::createStream(char const*, unsigned int, FMOD_CREATESOUNDEXINFO*, FMOD::Sound**)
+000c2204	   240	_ZN4FMOD6System9createDSPEPK20FMOD_DSP_DESCRIPTIONPPNS_3DSPE	FMOD::System::createDSP(FMOD_DSP_DESCRIPTION const*, FMOD::DSP**)
+000c22f4	   240	_ZN4FMOD6System15createDSPByTypeE13FMOD_DSP_TYPEPPNS_3DSPE	FMOD::System::createDSPByType(FMOD_DSP_TYPE, FMOD::DSP**)
+000c23e4	   240	_ZN4FMOD6System18createChannelGroupEPKcPPNS_12ChannelGroupE	FMOD::System::createChannelGroup(char const*, FMOD::ChannelGroup**)
+000c24d4	   240	_ZN4FMOD6System16createSoundGroupEPKcPPNS_10SoundGroupE	FMOD::System::createSoundGroup(char const*, FMOD::SoundGroup**)
+000c25c4	   184	_ZN4FMOD6System14createReverb3DEPPNS_8Reverb3DE	FMOD::System::createReverb3D(FMOD::Reverb3D**)
+000c267c	   344	_ZN4FMOD6System9playSoundEPNS_5SoundEPNS_12ChannelGroupEbPPNS_7ChannelE	FMOD::System::playSound(FMOD::Sound*, FMOD::ChannelGroup*, bool, FMOD::Channel**)
+000c27d4	   344	_ZN4FMOD6System7playDSPEPNS_3DSPEPNS_12ChannelGroupEbPPNS_7ChannelE	FMOD::System::playDSP(FMOD::DSP*, FMOD::ChannelGroup*, bool, FMOD::Channel**)
+000c292c	   240	_ZN4FMOD6System10getChannelEiPPNS_7ChannelE	FMOD::System::getChannel(int, FMOD::Channel**)
+000c2a1c	   172	_ZN4FMOD6System21getMasterChannelGroupEPPNS_12ChannelGroupE	FMOD::System::getMasterChannelGroup(FMOD::ChannelGroup**)
+000c2ac8	   184	_ZN4FMOD6System19getMasterSoundGroupEPPNS_10SoundGroupE	FMOD::System::getMasterSoundGroup(FMOD::SoundGroup**)
+000c2b80	   312	_ZN4FMOD6System24attachChannelGroupToPortEjyPNS_12ChannelGroupEb	FMOD::System::attachChannelGroupToPort(unsigned int, unsigned long long, FMOD::ChannelGroup*, bool)
+000c2cb8	   184	_ZN4FMOD6System26detachChannelGroupFromPortEPNS_12ChannelGroupE	FMOD::System::detachChannelGroupFromPort(FMOD::ChannelGroup*)
+000c2d70	   240	_ZN4FMOD6System19setReverbPropertiesEiPK22FMOD_REVERB_PROPERTIES	FMOD::System::setReverbProperties(int, FMOD_REVERB_PROPERTIES const*)
+000c2e60	   240	_ZN4FMOD6System19getReverbPropertiesEiP22FMOD_REVERB_PROPERTIES	FMOD::System::getReverbProperties(int, FMOD_REVERB_PROPERTIES*)
+000c2f50	   156	_ZN4FMOD6System7lockDSPEv	FMOD::System::lockDSP()
+000c2fec	   156	_ZN4FMOD6System9unlockDSPEv	FMOD::System::unlockDSP()
+000c3088	   240	_ZN4FMOD6System19getRecordNumDriversEPiS1_	FMOD::System::getRecordNumDrivers(int*, int*)
+000c3178	   532	_ZN4FMOD6System19getRecordDriverInfoEiPciP9FMOD_GUIDPiP16FMOD_SPEAKERMODES4_Pj	FMOD::System::getRecordDriverInfo(int, char*, int, FMOD_GUID*, int*, FMOD_SPEAKERMODE*, int*, unsigned int*)
+000c338c	   240	_ZN4FMOD6System17getRecordPositionEiPj	FMOD::System::getRecordPosition(int, unsigned int*)
+000c347c	   292	_ZN4FMOD6System11recordStartEiPNS_5SoundEb	FMOD::System::recordStart(int, FMOD::Sound*, bool)
+000c35a0	   184	_ZN4FMOD6System10recordStopEi	FMOD::System::recordStop(int)
+000c3658	   240	_ZN4FMOD6System11isRecordingEiPb	FMOD::System::isRecording(int, bool*)
+000c3748	   292	_ZN4FMOD6System14createGeometryEiiPPNS_8GeometryE	FMOD::System::createGeometry(int, int, FMOD::Geometry**)
+000c386c	   184	_ZN4FMOD6System19setGeometrySettingsEf	FMOD::System::setGeometrySettings(float)
+000c3924	   184	_ZN4FMOD6System19getGeometrySettingsEPf	FMOD::System::getGeometrySettings(float*)
+000c39dc	   292	_ZN4FMOD6System12loadGeometryEPKviPPNS_8GeometryE	FMOD::System::loadGeometry(void const*, int, FMOD::Geometry**)
+000c3b00	   340	_ZN4FMOD6System20getGeometryOcclusionEPK11FMOD_VECTORS3_PfS4_	FMOD::System::getGeometryOcclusion(FMOD_VECTOR const*, FMOD_VECTOR const*, float*, float*)
+000c3c54	   184	_ZN4FMOD6System15setNetworkProxyEPKc	FMOD::System::setNetworkProxy(char const*)
+000c3d0c	   240	_ZN4FMOD6System15getNetworkProxyEPci	FMOD::System::getNetworkProxy(char*, int)
+000c3dfc	   184	_ZN4FMOD6System17setNetworkTimeoutEi	FMOD::System::setNetworkTimeout(int)
+000c3eb4	   184	_ZN4FMOD6System17getNetworkTimeoutEPi	FMOD::System::getNetworkTimeout(int*)
+000c3f6c	   172	_ZN4FMOD6System11setUserDataEPv	FMOD::System::setUserData(void*)
+000c4018	   172	_ZN4FMOD6System11getUserDataEPPv	FMOD::System::getUserData(void**)
+000c40c4	     8	FMOD_Debug_Initialize	FMOD_Debug_Initialize
+000c4204	    92	FMOD_File_SetDiskBusy	FMOD_File_SetDiskBusy
+000c4260	    48	FMOD_File_GetDiskBusy	FMOD_File_GetDiskBusy
+000ccb68	   332	JNI_OnLoad	JNI_OnLoad
+000cf784	   140	Java_org_fmod_MediaCodec_fmodReadAt	Java_org_fmod_MediaCodec_fmodReadAt
+000cf810	    64	Java_org_fmod_MediaCodec_fmodGetSize	Java_org_fmod_MediaCodec_fmodGetSize
+000ea380	  1612	PLII_Encode_Init	PLII_Encode_Init
+000ea9cc	    68	DSP_Saturate	DSP_Saturate
+000eaa10	   192	Pole_Zero_Filter	Pole_Zero_Filter
+000eaad0	   204	Pole_Zero_Filter_Phase	Pole_Zero_Filter_Phase
+000eab9c	   268	Biquad_Filter	Biquad_Filter
+000eaca8	  3372	PLII_Encode	PLII_Encode
+000eb9d4	     0	__aeabi_uidiv	__aeabi_uidiv
+000eb9d4	   168	__udivsi3	__udivsi3
+000eba7c	    32	__aeabi_uidivmod	__aeabi_uidivmod
+000eba9c	     0	__aeabi_idiv	__aeabi_idiv
+000eba9c	   220	__divsi3	__divsi3
+000ebb78	    32	__aeabi_idivmod	__aeabi_idivmod
+000ebb98	     0	__aeabi_drsub	__aeabi_drsub
+000ebba0	   688	__aeabi_dsub	__aeabi_dsub
+000ebba0	   688	__subdf3	__subdf3
+000ebba4	   684	__adddf3	__adddf3
+000ebba4	   684	__aeabi_dadd	__aeabi_dadd
+000ebe50	    36	__aeabi_ui2d	__aeabi_ui2d
+000ebe50	    36	__floatunsidf	__floatunsidf
+000ebe74	    40	__aeabi_i2d	__aeabi_i2d
+000ebe74	    40	__floatsidf	__floatsidf
+000ebe9c	    64	__aeabi_f2d	__aeabi_f2d
+000ebe9c	    64	__extendsfdf2	__extendsfdf2
+000ebedc	   116	__aeabi_ul2d	__aeabi_ul2d
+000ebedc	   116	__floatundidf	__floatundidf
+000ebef0	    96	__aeabi_l2d	__aeabi_l2d
+000ebef0	    96	__floatdidf	__floatdidf
+000ebf50	   412	__aeabi_frsub	__aeabi_frsub
+000ebf58	   404	__aeabi_fsub	__aeabi_fsub
+000ebf58	   404	__subsf3	__subsf3
+000ebf5c	   400	__addsf3	__addsf3
+000ebf5c	   400	__aeabi_fadd	__aeabi_fadd
+000ec0ec	    40	__aeabi_ui2f	__aeabi_ui2f
+000ec0ec	    40	__floatunsisf	__floatunsisf
+000ec0f4	    32	__aeabi_i2f	__aeabi_i2f
+000ec0f4	    32	__floatsisf	__floatsisf
+000ec114	   140	__aeabi_ul2f	__aeabi_ul2f
+000ec114	   140	__floatundisf	__floatundisf
+000ec124	   124	__aeabi_l2f	__aeabi_l2f
+000ec124	   124	__floatdisf	__floatdisf
+000ec1a0	     0	__aeabi_uldivmod	__aeabi_uldivmod
+000ec1dc	    16	__aeabi_idiv0	__aeabi_idiv0
+000ec1dc	    16	__aeabi_ldiv0	__aeabi_ldiv0
+000ec1ec	    56	__popcountsi2	__popcountsi2
+000ec224	    56	__aeabi_f2lz	__aeabi_f2lz
+000ec224	    56	__fixsfdi	__fixsfdi
+000ec25c	    68	__aeabi_d2lz	__aeabi_d2lz
+000ec25c	    68	__fixdfdi	__fixdfdi
+000ec2a0	   108	__aeabi_f2ulz	__aeabi_f2ulz
+000ec2a0	   108	__fixunssfdi	__fixunssfdi
+000ec30c	   104	__aeabi_d2ulz	__aeabi_d2ulz
+000ec30c	   104	__fixunsdfdi	__fixunsdfdi
+000ec374	    60	__gnu_ldivmod_helper	__gnu_ldivmod_helper
+000ec3b0	    60	__gnu_uldivmod_helper	__gnu_uldivmod_helper
+000ec820	     8	_Unwind_GetCFA	_Unwind_GetCFA
+000ec828	   164	__gnu_Unwind_RaiseException	__gnu_Unwind_RaiseException
+000ec8cc	    28	__gnu_Unwind_ForcedUnwind	__gnu_Unwind_ForcedUnwind
+000ec8e8	   116	__gnu_Unwind_Resume	__gnu_Unwind_Resume
+000ec95c	    32	__gnu_Unwind_Resume_or_Rethrow	__gnu_Unwind_Resume_or_Rethrow
+000ec97c	     4	_Unwind_Complete	_Unwind_Complete
+000ec980	    32	_Unwind_DeleteException	_Unwind_DeleteException
+000ec9a0	    92	_Unwind_VRS_Get	_Unwind_VRS_Get
+000eca24	    92	_Unwind_VRS_Set	_Unwind_VRS_Set
+000ecaac	   196	__gnu_Unwind_Backtrace	__gnu_Unwind_Backtrace
+000ecf60	     8	__aeabi_unwind_cpp_pr0	__aeabi_unwind_cpp_pr0
+000ecf68	     8	__aeabi_unwind_cpp_pr1	__aeabi_unwind_cpp_pr1
+000ecf70	     8	__aeabi_unwind_cpp_pr2	__aeabi_unwind_cpp_pr2
+000ecf78	   844	_Unwind_VRS_Pop	_Unwind_VRS_Pop
+000ed2c4	    20	__restore_core_regs	__restore_core_regs
+000ed2c4	    20	restore_core_regs	restore_core_regs
+000ed2d8	     0	__gnu_Unwind_Restore_VFP	__gnu_Unwind_Restore_VFP
+000ed2e0	     0	__gnu_Unwind_Save_VFP	__gnu_Unwind_Save_VFP
+000ed2e8	     0	__gnu_Unwind_Restore_VFP_D	__gnu_Unwind_Restore_VFP_D
+000ed2f0	     0	__gnu_Unwind_Save_VFP_D	__gnu_Unwind_Save_VFP_D
+000ed2f8	     0	__gnu_Unwind_Restore_VFP_D_16_to_31	__gnu_Unwind_Restore_VFP_D_16_to_31
+000ed300	     0	__gnu_Unwind_Save_VFP_D_16_to_31	__gnu_Unwind_Save_VFP_D_16_to_31
+000ed308	     0	__gnu_Unwind_Restore_WMMXD	__gnu_Unwind_Restore_WMMXD
+000ed34c	     0	__gnu_Unwind_Save_WMMXD	__gnu_Unwind_Save_WMMXD
+000ed390	     0	__gnu_Unwind_Restore_WMMXC	__gnu_Unwind_Restore_WMMXC
+000ed3a4	     0	__gnu_Unwind_Save_WMMXC	__gnu_Unwind_Save_WMMXC
+000ed3b8	    36	_Unwind_RaiseException	_Unwind_RaiseException
+000ed3b8	    36	___Unwind_RaiseException	___Unwind_RaiseException
+000ed3dc	    36	_Unwind_Resume	_Unwind_Resume
+000ed3dc	    36	___Unwind_Resume	___Unwind_Resume
+000ed400	    36	_Unwind_Resume_or_Rethrow	_Unwind_Resume_or_Rethrow
+000ed400	    36	___Unwind_Resume_or_Rethrow	___Unwind_Resume_or_Rethrow
+000ed424	    36	_Unwind_ForcedUnwind	_Unwind_ForcedUnwind
+000ed424	    36	___Unwind_ForcedUnwind	___Unwind_ForcedUnwind
+000ed448	    36	_Unwind_Backtrace	_Unwind_Backtrace
+000ed448	    36	___Unwind_Backtrace	___Unwind_Backtrace
+000ed4f8	   892	__gnu_unwind_execute	__gnu_unwind_execute
+000ed874	    64	__gnu_unwind_frame	__gnu_unwind_frame
+000ed8b4	    16	_Unwind_GetRegionStart	_Unwind_GetRegionStart
+000ed8c4	    28	_Unwind_GetLanguageSpecificData	_Unwind_GetLanguageSpecificData
+000ed8e0	     8	_Unwind_GetDataRelBase	_Unwind_GetDataRelBase
+000ed8e8	     8	_Unwind_GetTextRelBase	_Unwind_GetTextRelBase
+000ed8f0	   620	__aeabi_dmul	__aeabi_dmul
+000ed8f0	   620	__muldf3	__muldf3
+000edb5c	   516	__aeabi_ddiv	__aeabi_ddiv
+000edb5c	   516	__divdf3	__divdf3
+000edd60	   152	__gedf2	__gedf2
+000edd60	   152	__gtdf2	__gtdf2
+000edd68	   144	__ledf2	__ledf2
+000edd68	   144	__ltdf2	__ltdf2
+000edd70	   136	__cmpdf2	__cmpdf2
+000edd70	   136	__eqdf2	__eqdf2
+000edd70	   136	__nedf2	__nedf2
+000eddf8	    48	__aeabi_cdrcmple	__aeabi_cdrcmple
+000ede14	    20	__aeabi_cdcmpeq	__aeabi_cdcmpeq
+000ede14	    20	__aeabi_cdcmple	__aeabi_cdcmple
+000ede28	    20	__aeabi_dcmpeq	__aeabi_dcmpeq
+000ede3c	    20	__aeabi_dcmplt	__aeabi_dcmplt
+000ede50	    20	__aeabi_dcmple	__aeabi_dcmple
+000ede64	    20	__aeabi_dcmpge	__aeabi_dcmpge
+000ede78	    20	__aeabi_dcmpgt	__aeabi_dcmpgt
+000ede8c	    84	__aeabi_d2uiz	__aeabi_d2uiz
+000ede8c	    84	__fixunsdfsi	__fixunsdfsi
+000edee0	   116	__gesf2	__gesf2
+000edee0	   116	__gtsf2	__gtsf2
+000edee8	   108	__lesf2	__lesf2
+000edee8	   108	__ltsf2	__ltsf2
+000edef0	   100	__cmpsf2	__cmpsf2
+000edef0	   100	__eqsf2	__eqsf2
+000edef0	   100	__nesf2	__nesf2
+000edf54	    36	__aeabi_cfrcmple	__aeabi_cfrcmple
+000edf64	    20	__aeabi_cfcmpeq	__aeabi_cfcmpeq
+000edf64	    20	__aeabi_cfcmple	__aeabi_cfcmple
+000edf78	    20	__aeabi_fcmpeq	__aeabi_fcmpeq
+000edf8c	    20	__aeabi_fcmplt	__aeabi_fcmplt
+000edfa0	    20	__aeabi_fcmple	__aeabi_fcmple
+000edfb4	    20	__aeabi_fcmpge	__aeabi_fcmpge
+000edfc8	    20	__aeabi_fcmpgt	__aeabi_fcmpgt
+000edfdc	  1144	__divdi3	__divdi3
+000ee454	   996	__udivdi3	__udivdi3
+0011375c	    20	SurrLPFCoeffs	SurrLPFCoeffs
+00113770	    20	MainLPFCoeffs	MainLPFCoeffs
+00113784	    12	SurrPhase4Coeffs_48	SurrPhase4Coeffs_48
+00113790	    12	SurrPhase3Coeffs_48	SurrPhase3Coeffs_48
+0011379c	    12	SurrPhase2Coeffs_48	SurrPhase2Coeffs_48
+001137a8	    12	SurrPhase1Coeffs_48	SurrPhase1Coeffs_48
+001137b4	    12	SurrHPFCoeffs_48	SurrHPFCoeffs_48
+001137c0	    12	MainPhase4Coeffs_48	MainPhase4Coeffs_48
+001137cc	    12	MainPhase3Coeffs_48	MainPhase3Coeffs_48
+001137d8	    12	MainPhase2Coeffs_48	MainPhase2Coeffs_48
+001137e4	    12	MainPhase1Coeffs_48	MainPhase1Coeffs_48
+001137f0	    12	MainHPFCoeffs_48	MainHPFCoeffs_48
+001137fc	    12	SurrPhase4Coeffs_44	SurrPhase4Coeffs_44
+00113808	    12	SurrPhase3Coeffs_44	SurrPhase3Coeffs_44
+00113814	    12	SurrPhase2Coeffs_44	SurrPhase2Coeffs_44
+00113820	    12	SurrPhase1Coeffs_44	SurrPhase1Coeffs_44
+0011382c	    12	SurrHPFCoeffs_44	SurrHPFCoeffs_44
+00113838	    12	MainPhase4Coeffs_44	MainPhase4Coeffs_44
+00113844	    12	MainPhase3Coeffs_44	MainPhase3Coeffs_44
+00113850	    12	MainPhase2Coeffs_44	MainPhase2Coeffs_44
+0011385c	    12	MainPhase1Coeffs_44	MainPhase1Coeffs_44
+00113868	    12	MainHPFCoeffs_44	MainHPFCoeffs_44
+00113874	    12	SurrPhase4Coeffs_32	SurrPhase4Coeffs_32
+00113880	    12	SurrPhase3Coeffs_32	SurrPhase3Coeffs_32
+0011388c	    12	SurrPhase2Coeffs_32	SurrPhase2Coeffs_32
+00113898	    12	SurrPhase1Coeffs_32	SurrPhase1Coeffs_32
+001138a4	    12	SurrHPFCoeffs_32	SurrHPFCoeffs_32
+001138b0	    12	MainPhase4Coeffs_32	MainPhase4Coeffs_32
+001138bc	    12	MainPhase3Coeffs_32	MainPhase3Coeffs_32
+001138c8	    12	MainPhase2Coeffs_32	MainPhase2Coeffs_32
+001138d4	    12	MainPhase1Coeffs_32	MainPhase1Coeffs_32
+001138e0	    12	MainHPFCoeffs	MainHPFCoeffs
+001138ec	   256	__popcount_tab	__popcount_tab
+001224e0	     0	__bss_start	__bss_start
+001224e0	     0	_edata	_edata
+0015bd8c	     4	nPreviousInit	nPreviousInit
+0015bd90	    16	MainLPFVars_C	MainLPFVars_C
+0015bda0	    16	MainLPFVars_L	MainLPFVars_L
+0015bdb0	    16	MainLPFVars_R	MainLPFVars_R
+0015bdc0	    16	SurrLPF1Vars_Ls	SurrLPF1Vars_Ls
+0015bdd0	    16	SurrLPF1Vars_Rs	SurrLPF1Vars_Rs
+0015bde0	    16	SurrLPF2Vars_Ls	SurrLPF2Vars_Ls
+0015bdf0	    16	SurrLPF2Vars_Rs	SurrLPF2Vars_Rs
+0015be00	     8	MainHPFVars_C	MainHPFVars_C
+0015be08	     8	MainHPFVars_L	MainHPFVars_L
+0015be10	     8	MainHPFVars_R	MainHPFVars_R
+0015be18	     8	MainPhase1Vars_C	MainPhase1Vars_C
+0015be20	     8	MainPhase1Vars_L	MainPhase1Vars_L
+0015be28	     8	MainPhase1Vars_R	MainPhase1Vars_R
+0015be30	     8	MainPhase2Vars_C	MainPhase2Vars_C
+0015be38	     8	MainPhase2Vars_L	MainPhase2Vars_L
+0015be40	     8	MainPhase2Vars_R	MainPhase2Vars_R
+0015be48	     8	MainPhase3Vars_C	MainPhase3Vars_C
+0015be50	     8	MainPhase3Vars_L	MainPhase3Vars_L
+0015be58	     8	MainPhase3Vars_R	MainPhase3Vars_R
+0015be60	     8	MainPhase4Vars_C	MainPhase4Vars_C
+0015be68	     8	MainPhase4Vars_L	MainPhase4Vars_L
+0015be70	     8	MainPhase4Vars_R	MainPhase4Vars_R
+0015be78	     8	SurrHPF1Vars_Ls	SurrHPF1Vars_Ls
+0015be80	     8	SurrHPF1Vars_Rs	SurrHPF1Vars_Rs
+0015be88	     8	SurrHPF2Vars_Ls	SurrHPF2Vars_Ls
+0015be90	     8	SurrHPF2Vars_Rs	SurrHPF2Vars_Rs
+0015be98	     8	SurrPhase1Vars_Ls	SurrPhase1Vars_Ls
+0015bea0	     8	SurrPhase1Vars_Rs	SurrPhase1Vars_Rs
+0015bea8	     8	SurrPhase2Vars_Ls	SurrPhase2Vars_Ls
+0015beb0	     8	SurrPhase2Vars_Rs	SurrPhase2Vars_Rs
+0015beb8	     8	SurrPhase3Vars_Ls	SurrPhase3Vars_Ls
+0015bec0	     8	SurrPhase3Vars_Rs	SurrPhase3Vars_Rs
+0015bec8	     8	SurrPhase4Vars_Ls	SurrPhase4Vars_Ls
+0015bed0	     8	SurrPhase4Vars_Rs	SurrPhase4Vars_Rs
+0015bed8	     4	p_MainHPFCoeffs	p_MainHPFCoeffs
+0015bedc	     4	p_MainLPFCoeffs	p_MainLPFCoeffs
+0015bee0	     4	p_MainPhase1Coeffs	p_MainPhase1Coeffs
+0015bee4	     4	p_MainPhase2Coeffs	p_MainPhase2Coeffs
+0015bee8	     4	p_MainPhase3Coeffs	p_MainPhase3Coeffs
+0015beec	     4	p_MainPhase4Coeffs	p_MainPhase4Coeffs
+0015bef0	     4	p_SurrHPFCoeffs	p_SurrHPFCoeffs
+0015bef4	     4	p_SurrLPFCoeffs	p_SurrLPFCoeffs
+0015bef8	     4	p_SurrPhase1Coeffs	p_SurrPhase1Coeffs
+0015befc	     4	p_SurrPhase2Coeffs	p_SurrPhase2Coeffs
+0015bf00	     4	p_SurrPhase3Coeffs	p_SurrPhase3Coeffs
+0015bf04	     4	p_SurrPhase4Coeffs	p_SurrPhase4Coeffs
+0015bf08	     0	_end	_end

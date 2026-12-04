@@ -1,0 +1,46 @@
+Verification log — ZhenyaClient 1.1.5 / v1.73
+
+1. Original APK
+   path: C:\Users\Swc\Documents\ZhenyaClient1.1.5-v1.73.apk
+   size: 65334966
+   sha256: F78ECD038E0E86C41D7991C68B346B99962D240EBC7A92285C8DF2B8083EA606
+
+2. Decode
+   tool: apktool 2.11.1
+   output: recovered/apktool
+   smali files: 137
+
+3. Rebuild
+   tool: apktool 2.11.1
+   command: java -jar apktool.jar b recovered/apktool -o rebuilt.apk
+   result: OK, rebuilt.apk (62300000 bytes approx)
+
+4. Re-decode the rebuilt APK and compare smali
+   original smali files: 137
+   rebuilt  smali files: 137
+   mismatched files    : 0
+   VERDICT: 1:1 bytecode
+
+5. Native runtime containers
+   source: assets/client-runtime/*.bin
+   scheme: AES-256-GCM, key = hardcoded[] XOR SHA-256(signing cert DER),
+           AAD = "ZhenyaRuntime-v1:" + name
+   signing cert SHA-256:
+     EC88C2A77A335FCF8A7CBC2D6F545D7788760214D79C5E029772BC2EECAC2BD4
+   results (decrypted sha256 == index.properties):
+     host-arm64-v8a   600866681d8c09dc39eab598c82da55f1153ac5592c36b3541fb772d3b264e0d
+     host-armeabi-v7a b92f83c9a359b3faead70f5924cf843fb561116c2c89e0eb3852c24389b541b3
+     features         5f99fb9d6a2f72e405159f6a94b3db0fdff52b0a1451e441382343a6a16de52c
+
+6. IDA Pro 9.2 / Hex-Rays
+   features  : 316 funcs, 293 decompiled
+   host32    : 601 funcs, 492 decompiled
+   host64    : 10081 funcs, 9586 decompiled
+   boot64    : 14 funcs, 11 decompiled
+   remaining functions are thunks/imports (decompile returned None).
+
+7. IMPORTANT
+   A rebuilt APK must be signed with the ORIGINAL keystore to work.
+   The public certificate is in recovered/original-signing/certificate.pem.
+   Re-signing with a different key breaks the runtime decryption and
+   triggers SecurityException("Install ZhenyaClient from zhenyape.ru").

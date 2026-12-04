@@ -1,0 +1,29 @@
+version: 2.11.1
+apkFileName: ZhenyaClient1.1.5-v1.73.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 29
+  targetSdkVersion: 35
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 1073
+  versionName: 1.73
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- jpg
+- png
+- so
+- assets/client-runtime/features.bin
+- assets/client-runtime/host-arm64-v8a.bin
+- assets/client-runtime/host-armeabi-v7a.bin
+- assets/client-ui.zip
+- assets/game/base.apk
